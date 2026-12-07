@@ -100,7 +100,6 @@
         },
         "nodes": [
             "8b22da48da2e394d",
-            "e4bff4a63e941ae4",
             "a8f7a8e22188b241",
             "f718cdc41e77cc61",
             "e15a57a52885abb4",
@@ -109,7 +108,7 @@
         ],
         "x": 1674,
         "y": 319,
-        "w": 582,
+        "w": 572,
         "h": 162
     },
     {
@@ -147,6 +146,7 @@
             "8323d9df1a33361f",
             "b4a22130849dc2fd",
             "837f7cb7e90c79b2",
+            "6d8f4b2c91a73e05",
             "9e1e9f643190ed9b",
             "09e5a27e734563ec",
             "8cefe102fdac8f6d",
@@ -181,13 +181,12 @@
         },
         "nodes": [
             "1cea67589a3263cf",
-            "6bc8d9ffdfb8617d",
-            "93779efabc7f2f1e",
             "5751df86539508c3",
             "dfa3575207f1f64b",
             "c7b42e28e57c0722",
             "59fccb7d841f7b81",
-            "cf362def8dd4f244"
+            "cf362def8dd4f244",
+            "5ec00a6df9ac6833"
         ],
         "x": 1674,
         "y": 239,
@@ -675,7 +674,7 @@
         "usetls": false,
         "tls": "",
         "influxdbVersion": "2.0",
-        "url": "http://192.168.233.132:8086",
+        "url": "http://172.18.0.1:8086",
         "timeout": 10,
         "rejectUnauthorized": true
     },
@@ -1359,25 +1358,6 @@
         "wires": []
     },
     {
-        "id": "e4bff4a63e941ae4",
-        "type": "influxdb out",
-        "z": "ef36078daea9a17d",
-        "g": "0ea913df86e0cd50",
-        "influxdb": "7ab959fb652146c1",
-        "name": "influx-db2",
-        "measurement": "prueba",
-        "precision": "",
-        "retentionPolicy": "",
-        "database": "database",
-        "precisionV18FluxV20": "ms",
-        "retentionPolicyV18Flux": "",
-        "org": "mi-organizacion",
-        "bucket": "mi-bucket",
-        "x": 2170,
-        "y": 440,
-        "wires": []
-    },
-    {
         "id": "52649840d26bda93",
         "type": "function",
         "z": "ef36078daea9a17d",
@@ -1671,8 +1651,7 @@
         "g": "0ea913df86e0cd50",
         "name": "influxdb 01",
         "links": [
-            "aafa0cb7eac3941f",
-            "1569ddfd44cd5184"
+            "aafa0cb7eac3941f"
         ],
         "x": 1715,
         "y": 400,
@@ -1704,16 +1683,16 @@
         "g": "0ea913df86e0cd50",
         "influxdb": "7ab959fb652146c1",
         "name": "influx-db2",
-        "measurement": "prueba",
+        "measurement": "MEDICION",
         "precision": "",
         "retentionPolicy": "",
         "database": "database",
         "precisionV18FluxV20": "ms",
         "retentionPolicyV18Flux": "",
-        "org": "mi-organizacion",
-        "bucket": "mi-bucket",
-        "x": 2170,
-        "y": 400,
+        "org": "compass",
+        "bucket": "MMBucket",
+        "x": 2160,
+        "y": 440,
         "wires": []
     },
     {
@@ -1723,14 +1702,13 @@
         "g": "0ea913df86e0cd50",
         "name": "link in 2",
         "links": [
-            "a5ae752986aee094",
-            "cca4c0fb39c8e885"
+            "a5ae752986aee094"
         ],
         "x": 1715,
         "y": 440,
         "wires": [
             [
-                "e4bff4a63e941ae4"
+                "a8f7a8e22188b241"
             ]
         ]
     },
@@ -2005,7 +1983,7 @@
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
         "name": "Dato_array_influxdb",
-        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2) {\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate: fix(r[0], 2),       // kg/h\n    density: fix(r[1], 4),              // kg/m3 (mayor resolución)\n    temperature: fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),     // m3/h\n    pressure: fix(r[4], 2),\n    mass_total: fix(r[5], 2),\n    volume_total: fix(r[6], 2),\n    mass_inventory: fix(r[7], 2),\n    volume_inventory: fix(r[8], 2)\n};\n\nmsg.measurement = \"micromotion_800\";\nreturn msg;\n",
+        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2) {\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate: fix(r[0], 2),       // kg/h\n    density: fix(r[1], 4),              // kg/m3 (mayor resolución)\n    temperature: fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),     // m3/h\n    pressure: fix(r[4], 2),\n    mass_total: fix(r[5], 2),\n    volume_total: fix(r[6], 2),\n    mass_inventory: fix(r[7], 2),\n    volume_inventory: fix(r[8], 2)\n};\n\nmsg.measurement = \"EndressHauser\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2194,7 +2172,7 @@
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"EndressHauser\";\n\nreturn msg;\n\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2351,7 +2329,8 @@
         "y": 320,
         "wires": [
             [
-                "8323d9df1a33361f"
+                "8323d9df1a33361f",
+                "6d8f4b2c91a73e05"
             ],
             []
         ]
@@ -2605,44 +2584,6 @@
         ]
     },
     {
-        "id": "6bc8d9ffdfb8617d",
-        "type": "influxdb out",
-        "z": "1cb4dead23c098a8",
-        "g": "2b5552fa382df51a",
-        "influxdb": "7ab959fb652146c1",
-        "name": "influx-db2",
-        "measurement": "prueba",
-        "precision": "",
-        "retentionPolicy": "",
-        "database": "database",
-        "precisionV18FluxV20": "ms",
-        "retentionPolicyV18Flux": "",
-        "org": "mi-organizacion",
-        "bucket": "mi-bucket",
-        "x": 2170,
-        "y": 360,
-        "wires": []
-    },
-    {
-        "id": "93779efabc7f2f1e",
-        "type": "influxdb out",
-        "z": "1cb4dead23c098a8",
-        "g": "2b5552fa382df51a",
-        "influxdb": "7ab959fb652146c1",
-        "name": "influx-db2",
-        "measurement": "prueba",
-        "precision": "",
-        "retentionPolicy": "",
-        "database": "database",
-        "precisionV18FluxV20": "ms",
-        "retentionPolicyV18Flux": "",
-        "org": "mi-organizacion",
-        "bucket": "mi-bucket",
-        "x": 2170,
-        "y": 320,
-        "wires": []
-    },
-    {
         "id": "5751df86539508c3",
         "type": "link in",
         "z": "1cb4dead23c098a8",
@@ -2655,7 +2596,7 @@
         "y": 360,
         "wires": [
             [
-                "6bc8d9ffdfb8617d"
+                "5ec00a6df9ac6833"
             ]
         ]
     },
@@ -2721,9 +2662,9 @@
         "y": 320,
         "wires": [
             [
-                "93779efabc7f2f1e",
                 "59fccb7d841f7b81",
-                "cf362def8dd4f244"
+                "cf362def8dd4f244",
+                "5ec00a6df9ac6833"
             ]
         ]
     },
@@ -2794,8 +2735,7 @@
         "g": "78cb70a02104202a",
         "name": "link in 8",
         "links": [
-            "7571391c04ef4ba6",
-            "20e49006cb926433"
+            "7571391c04ef4ba6"
         ],
         "x": 955,
         "y": 260,
@@ -2981,6 +2921,42 @@
         "statusType": "auto",
         "x": 920,
         "y": 880,
+        "wires": []
+    },
+    {
+        "id": "6d8f4b2c91a73e05",
+        "type": "debug",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "Micromotion_Req Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 870,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "5ec00a6df9ac6833",
+        "type": "influxdb out",
+        "z": "1cb4dead23c098a8",
+        "g": "2b5552fa382df51a",
+        "influxdb": "7ab959fb652146c1",
+        "name": "influx-db2",
+        "measurement": "MEDICION",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "compass",
+        "bucket": "MMBucket",
+        "x": 2160,
+        "y": 360,
         "wires": []
     },
     {
@@ -3635,8 +3611,7 @@
         "name": "link in 1",
         "links": [
             "a0647a319b3936f3",
-            "a537bb7a522aad7b",
-            "779dce05f7723440"
+            "a537bb7a522aad7b"
         ],
         "x": 305,
         "y": 1120,
@@ -3881,8 +3856,7 @@
         "name": "link in 6",
         "links": [
             "a0647a319b3936f3",
-            "a537bb7a522aad7b",
-            "779dce05f7723440"
+            "a537bb7a522aad7b"
         ],
         "x": 365,
         "y": 1280,
@@ -3992,8 +3966,7 @@
         "g": "fada5b59fe77f576",
         "name": "link in 7",
         "links": [
-            "99f11d91a0a33f49",
-            "94883e6f05ca9663"
+            "99f11d91a0a33f49"
         ],
         "x": 305,
         "y": 1080,
@@ -4531,8 +4504,7 @@
         "g": "7da3d4960bf44482",
         "name": "link in 3",
         "links": [
-            "aafa0cb7eac3941f",
-            "1569ddfd44cd5184"
+            "aafa0cb7eac3941f"
         ],
         "x": 315,
         "y": 180,
