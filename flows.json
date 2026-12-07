@@ -39,14 +39,12 @@
             "label": true
         },
         "nodes": [
-            "25b6455a435e6d80",
             "37c69294f7ae623a",
             "696ab35b22032a92",
             "943d623ab538bf48",
             "91e88e4c4d352eb1",
             "536abdc61c035830",
             "d256e0c7f5168b5d",
-            "7a65b43fb871e5b8",
             "52649840d26bda93",
             "557c5bfd4cd33c55",
             "270a0140e29bf9bf",
@@ -54,14 +52,15 @@
             "5923c5cf9d1e6e85",
             "a537bb7a522aad7b",
             "aafa0cb7eac3941f",
-            "a5ae752986aee094",
             "93c6ba35203c8114",
             "99f11d91a0a33f49",
-            "7571391c04ef4ba6"
+            "7571391c04ef4ba6",
+            "dd71f20fe0c6827a",
+            "bc980ada17198ea0"
         ],
-        "x": 114,
+        "x": 14,
         "y": 279,
-        "w": 1232,
+        "w": 1332,
         "h": 402
     },
     {
@@ -129,8 +128,8 @@
             "c476b2d989a20fb7",
             "d65b64433e81884e"
         ],
-        "x": 114,
-        "y": 179,
+        "x": 2194,
+        "y": 39,
         "w": 572,
         "h": 82
     },
@@ -140,31 +139,29 @@
         "z": "1cb4dead23c098a8",
         "name": "DUT",
         "style": {
-            "label": true
+            "label": true,
+            "stroke": "#bfdbef"
         },
         "nodes": [
             "8323d9df1a33361f",
             "b4a22130849dc2fd",
             "837f7cb7e90c79b2",
-            "6d8f4b2c91a73e05",
             "9e1e9f643190ed9b",
-            "09e5a27e734563ec",
-            "8cefe102fdac8f6d",
             "647cec0675873d1b",
             "c67a47dd80eae967",
             "ab772700b03d0067",
             "8cfb0751a2c53a43",
             "1efa79ebd2c0f405",
+            "782c01863e7d7e5d",
+            "19adb28d9918089a",
             "a0647a319b3936f3",
             "8a078a7eaff0c364",
-            "19adb28d9918089a",
-            "b31bf6667d291031",
-            "782c01863e7d7e5d"
+            "457c2cada22fa2df"
         ],
-        "x": 114,
-        "y": 199,
-        "w": 1432,
-        "h": 402
+        "x": 614,
+        "y": 399,
+        "w": 1492,
+        "h": 242
     },
     {
         "id": "2b5552fa382df51a",
@@ -180,18 +177,17 @@
             "color": "#767676"
         },
         "nodes": [
-            "1cea67589a3263cf",
-            "5751df86539508c3",
             "dfa3575207f1f64b",
             "c7b42e28e57c0722",
-            "59fccb7d841f7b81",
             "cf362def8dd4f244",
-            "5ec00a6df9ac6833"
+            "5ec00a6df9ac6833",
+            "5751df86539508c3",
+            "1cea67589a3263cf"
         ],
-        "x": 1674,
-        "y": 239,
-        "w": 582,
-        "h": 222
+        "x": 2284,
+        "y": 639,
+        "w": 572,
+        "h": 162
     },
     {
         "id": "4eaf2bb4f3531e3b",
@@ -210,8 +206,8 @@
             "6418974f0781e406",
             "b94fc4cb2840389d"
         ],
-        "x": 994,
-        "y": 119,
+        "x": 1274,
+        "y": 139,
         "w": 212,
         "h": 182
     },
@@ -299,12 +295,13 @@
             "07365959a512317a",
             "c2c4c21d5c3b5f63",
             "177bbb442604fd64",
-            "29d88e5f56138498"
+            "29d88e5f56138498",
+            "1bcb75df62788479"
         ],
         "x": 254,
         "y": 1459,
         "w": 992,
-        "h": 242
+        "h": 302
     },
     {
         "id": "a26d221f895f83c0",
@@ -317,14 +314,14 @@
         "nodes": [
             "b24ea120fe1f3ece",
             "09b48fb09d795850",
-            "ad2bef6b3706156b",
             "ef2a94c165768b60",
-            "2472f8cac348fdc8"
+            "2472f8cac348fdc8",
+            "70c1889965a254a2"
         ],
-        "x": 94,
-        "y": 139,
-        "w": 732,
-        "h": 142
+        "x": 74,
+        "y": 79,
+        "w": 792,
+        "h": 202
     },
     {
         "id": "03e74fb35e691e6d",
@@ -357,7 +354,6 @@
             "73d55cfc35c3827f",
             "0c50278b99dfaaaa",
             "923d103bb2ac367d",
-            "c6531f47511338e7",
             "e1ae7775cc80ab7d",
             "615b2e9e5f72e805",
             "d9b6fc048665472e"
@@ -450,25 +446,130 @@
             "label": true
         },
         "nodes": [
-            "3abc7439b584badc",
             "385379cf8f2c39c4",
             "9040cf3425894ad8",
             "11ad88c54807da54",
             "4c9337cdfb1da8e1",
             "1285cede54a7ae59",
             "e92c1c5aad185402",
-            "75a1152d6b89cae3",
             "f7506b0fdf4ec0cf",
             "e5c2aee300ed2a6f",
             "3bbea45eafea9ca0",
             "aa704b7665f5cb9e",
-            "587610697ee36b0d",
-            "683c919b4ce56a78"
+            "c87266f0727c790e",
+            "7a1873881902f329",
+            "4cfd9fd8430efaff",
+            "1521a32fb4529cd8",
+            "f8405bdd3be48b50",
+            "35db010aa5c1ce02",
+            "97edcdfc83c6d98b"
         ],
-        "x": 114,
+        "x": 34,
         "y": 719,
-        "w": 1212,
+        "w": 1292,
         "h": 402
+    },
+    {
+        "id": "7c6eeeeaec9fa7e6",
+        "type": "group",
+        "z": "1cb4dead23c098a8",
+        "name": "Yokogawa Grupo",
+        "style": {
+            "label": true,
+            "stroke": "#92d04f",
+            "color": "#92d04f"
+        },
+        "nodes": [
+            "1aef23de6734ce8b",
+            "263f81aaa4c05a35",
+            "ef274969ea9148b2",
+            "2ac0aba71794d20c",
+            "c4b77fb0e1d3b63b",
+            "69268a6cefcde474",
+            "ed8e85ece7294986",
+            "d4870321edf38307",
+            "eb336020065781bc",
+            "6fee28a7cfa1cdc8",
+            "c11817e3a7ddc4b8"
+        ],
+        "x": 614,
+        "y": 739,
+        "w": 1532,
+        "h": 162
+    },
+    {
+        "id": "3fbc14fc6c978a68",
+        "type": "group",
+        "z": "1cb4dead23c098a8",
+        "name": "Krohne grupo",
+        "style": {
+            "label": true,
+            "stroke": "#0070c0",
+            "color": "#0070c0"
+        },
+        "nodes": [
+            "a3b9f686de203b5f",
+            "ed6e185062583837",
+            "79e80b280064a3ee",
+            "9cfce4e24d25fbb7",
+            "6a0ad8e70d23bd3a",
+            "7f3f90324dae5ca7",
+            "3898588c6be74e09",
+            "810308526c29e595",
+            "ca10bb41b05b69f6",
+            "4f1512dc9bce1168",
+            "727cc7c7f67c3604"
+        ],
+        "x": 614,
+        "y": 939,
+        "w": 1552,
+        "h": 162
+    },
+    {
+        "id": "de25905ee3fbeab4",
+        "type": "group",
+        "z": "1cb4dead23c098a8",
+        "name": "EH grupo",
+        "style": {
+            "label": true,
+            "stroke": "#0070c0",
+            "color": "#0070c0"
+        },
+        "nodes": [
+            "d8114362ffdc89f2",
+            "e410905d0a96fa85",
+            "2c0f3066f6d8dc5d",
+            "4da736b13a042f44",
+            "0ef685991df2f436",
+            "b7bd3810a7443b18",
+            "2d491adc2ca1e988",
+            "0c16b99774bc18cd",
+            "d53ab5219f0f52b9",
+            "9aeb3a620f2f7d7c",
+            "d69c097aba64253c"
+        ],
+        "x": 614,
+        "y": 1139,
+        "w": 1552,
+        "h": 162
+    },
+    {
+        "id": "0e7a8ec179b58677",
+        "type": "group",
+        "z": "ef36078daea9a17d",
+        "name": "Envio a PLC",
+        "style": {
+            "stroke": "#6f2fa0",
+            "label": true
+        },
+        "nodes": [
+            "d4f4a9ae0bcadded",
+            "f8efd5ceea5c8303"
+        ],
+        "x": 1034,
+        "y": 139,
+        "w": 432,
+        "h": 82
     },
     {
         "id": "ea10aa6588c44835",
@@ -1149,23 +1250,6 @@
         "groupType": "default"
     },
     {
-        "id": "25b6455a435e6d80",
-        "type": "debug",
-        "z": "ef36078daea9a17d",
-        "g": "377b7623888125bb",
-        "name": "debug 2",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1160,
-        "y": 360,
-        "wires": []
-    },
-    {
         "id": "37c69294f7ae623a",
         "type": "function",
         "z": "ef36078daea9a17d",
@@ -1204,7 +1288,6 @@
         "y": 400,
         "wires": [
             [
-                "25b6455a435e6d80",
                 "5923c5cf9d1e6e85",
                 "aafa0cb7eac3941f",
                 "93c6ba35203c8114",
@@ -1235,7 +1318,7 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 460,
+        "x": 500,
         "y": 400,
         "wires": [
             [
@@ -1248,7 +1331,6 @@
         "id": "91e88e4c4d352eb1",
         "type": "modbus-getter",
         "z": "ef36078daea9a17d",
-        "d": true,
         "g": "377b7623888125bb",
         "name": "Pickoff",
         "showStatusActivities": false,
@@ -1268,8 +1350,8 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 450,
-        "y": 560,
+        "x": 510,
+        "y": 540,
         "wires": [
             [
                 "52649840d26bda93"
@@ -1301,7 +1383,7 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 490,
+        "x": 530,
         "y": 640,
         "wires": [
             [],
@@ -1330,32 +1412,13 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 230,
-        "y": 560,
+        "x": 130,
+        "y": 400,
         "wires": [
             [
-                "943d623ab538bf48",
-                "91e88e4c4d352eb1",
-                "536abdc61c035830"
+                "dd71f20fe0c6827a"
             ]
         ]
-    },
-    {
-        "id": "7a65b43fb871e5b8",
-        "type": "debug",
-        "z": "ef36078daea9a17d",
-        "g": "377b7623888125bb",
-        "name": "debug 1",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1160,
-        "y": 560,
-        "wires": []
     },
     {
         "id": "52649840d26bda93",
@@ -1371,7 +1434,7 @@
         "finalize": "",
         "libs": [],
         "x": 690,
-        "y": 560,
+        "y": 540,
         "wires": [
             [
                 "557c5bfd4cd33c55"
@@ -1384,7 +1447,7 @@
         "z": "ef36078daea9a17d",
         "g": "377b7623888125bb",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    Raw_tube_frequency: r[0],    // registro 4\n    Left_pickoff: r[1],         // ejemplo\n    Right_pickoff:  r[2],          // ejemplo\n    Drive_gain: fix(r[3])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -1395,8 +1458,7 @@
         "y": 560,
         "wires": [
             [
-                "7a65b43fb871e5b8",
-                "a5ae752986aee094"
+                "bc980ada17198ea0"
             ]
         ]
     },
@@ -1411,8 +1473,8 @@
         "host": "10.0.0.20",
         "timer": "10",
         "inputs": 1,
-        "x": 370,
-        "y": 220,
+        "x": 2450,
+        "y": 80,
         "wires": [
             [
                 "c476b2d989a20fb7"
@@ -1425,15 +1487,15 @@
         "z": "ef36078daea9a17d",
         "g": "f12e3be4b09320cd",
         "name": "debug 7",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 580,
-        "y": 220,
+        "x": 2660,
+        "y": 80,
         "wires": []
     },
     {
@@ -1458,8 +1520,8 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 220,
-        "y": 220,
+        "x": 2300,
+        "y": 80,
         "wires": [
             [
                 "f9360f41278f6259"
@@ -1651,7 +1713,8 @@
         "g": "0ea913df86e0cd50",
         "name": "influxdb 01",
         "links": [
-            "aafa0cb7eac3941f"
+            "aafa0cb7eac3941f",
+            "1521a32fb4529cd8"
         ],
         "x": 1715,
         "y": 400,
@@ -1670,7 +1733,8 @@
         "mode": "link",
         "links": [
             "8b22da48da2e394d",
-            "b0ba29bee1dfe8df"
+            "b0ba29bee1dfe8df",
+            "b269a3c809e0d56b"
         ],
         "x": 1265,
         "y": 400,
@@ -1711,20 +1775,6 @@
                 "a8f7a8e22188b241"
             ]
         ]
-    },
-    {
-        "id": "a5ae752986aee094",
-        "type": "link out",
-        "z": "ef36078daea9a17d",
-        "g": "377b7623888125bb",
-        "name": "Influxdb02",
-        "mode": "link",
-        "links": [
-            "f718cdc41e77cc61"
-        ],
-        "x": 1115,
-        "y": 600,
-        "wires": []
     },
     {
         "id": "e15a57a52885abb4",
@@ -1878,6 +1928,7 @@
         "id": "d4f4a9ae0bcadded",
         "type": "modbus-write",
         "z": "ef36078daea9a17d",
+        "g": "0e7a8ec179b58677",
         "name": "PLC-modbus-TCP",
         "showStatusActivities": false,
         "showErrors": false,
@@ -1891,17 +1942,19 @@
         "keepMsgProperties": false,
         "delayOnStart": false,
         "startDelayTime": "",
-        "x": 2070,
-        "y": 520,
+        "x": 1350,
+        "y": 180,
         "wires": [
             [],
             []
-        ]
+        ],
+        "info": "Envio de datos de caudal al PLC para control de caudal"
     },
     {
         "id": "f8efd5ceea5c8303",
         "type": "change",
         "z": "ef36078daea9a17d",
+        "g": "0e7a8ec179b58677",
         "name": "",
         "rules": [
             {
@@ -1917,8 +1970,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1780,
-        "y": 520,
+        "x": 1140,
+        "y": 180,
         "wires": [
             [
                 "d4f4a9ae0bcadded"
@@ -1937,23 +1990,6 @@
         ],
         "x": 915,
         "y": 320,
-        "wires": []
-    },
-    {
-        "id": "3abc7439b584badc",
-        "type": "debug",
-        "z": "ef36078daea9a17d",
-        "g": "9bb85c4925fb34a3",
-        "name": "debug 4",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1160,
-        "y": 800,
         "wires": []
     },
     {
@@ -1994,9 +2030,9 @@
         "y": 840,
         "wires": [
             [
-                "3abc7439b584badc",
-                "587610697ee36b0d",
-                "683c919b4ce56a78"
+                "1521a32fb4529cd8",
+                "f8405bdd3be48b50",
+                "7a1873881902f329"
             ]
         ]
     },
@@ -2118,32 +2154,13 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 230,
-        "y": 1000,
+        "x": 150,
+        "y": 820,
         "wires": [
             [
-                "11ad88c54807da54",
-                "4c9337cdfb1da8e1",
-                "1285cede54a7ae59"
+                "c87266f0727c790e"
             ]
         ]
-    },
-    {
-        "id": "75a1152d6b89cae3",
-        "type": "debug",
-        "z": "ef36078daea9a17d",
-        "g": "9bb85c4925fb34a3",
-        "name": "debug 5",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1160,
-        "y": 1000,
-        "wires": []
     },
     {
         "id": "f7506b0fdf4ec0cf",
@@ -2183,7 +2200,7 @@
         "y": 1000,
         "wires": [
             [
-                "75a1152d6b89cae3"
+                "97edcdfc83c6d98b"
             ]
         ]
     },
@@ -2210,7 +2227,81 @@
         "wires": []
     },
     {
-        "id": "587610697ee36b0d",
+        "id": "94056f79e8d3139d",
+        "type": "influxdb out",
+        "z": "ef36078daea9a17d",
+        "influxdb": "7ab959fb652146c1",
+        "name": "Influxdb _ MASTER bucket",
+        "measurement": "MEDICION_completa",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "compass",
+        "bucket": "MASTER",
+        "x": 1900,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "c87266f0727c790e",
+        "type": "switch",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "Revisa patron 2",
+        "property": "datos_equipo_preparado.patron",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "EH",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 220,
+        "y": 900,
+        "wires": [
+            [
+                "11ad88c54807da54",
+                "4c9337cdfb1da8e1",
+                "1285cede54a7ae59"
+            ]
+        ]
+    },
+    {
+        "id": "dd71f20fe0c6827a",
+        "type": "switch",
+        "z": "ef36078daea9a17d",
+        "g": "377b7623888125bb",
+        "name": "Revisa patron 1",
+        "property": "datos_equipo_preparado.patron",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "Micromotion",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 320,
+        "y": 400,
+        "wires": [
+            [
+                "943d623ab538bf48",
+                "91e88e4c4d352eb1",
+                "536abdc61c035830"
+            ]
+        ]
+    },
+    {
+        "id": "7a1873881902f329",
         "type": "change",
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
@@ -2229,14 +2320,47 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1180,
+        "x": 1160,
         "y": 940,
         "wires": [
-            []
+            [
+                "4cfd9fd8430efaff"
+            ]
         ]
     },
     {
-        "id": "683c919b4ce56a78",
+        "id": "4cfd9fd8430efaff",
+        "type": "link out",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "Instantaneo de master",
+        "mode": "link",
+        "links": [
+            "b93c041828bc3823",
+            "de708c5c0f55f896"
+        ],
+        "x": 1285,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "1521a32fb4529cd8",
+        "type": "link out",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "a influxdb 01",
+        "mode": "link",
+        "links": [
+            "8b22da48da2e394d",
+            "b0ba29bee1dfe8df",
+            "b269a3c809e0d56b"
+        ],
+        "x": 1245,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "f8405bdd3be48b50",
         "type": "change",
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
@@ -2255,11 +2379,74 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1180,
+        "x": 1160,
         "y": 900,
         "wires": [
-            []
+            [
+                "35db010aa5c1ce02"
+            ]
         ]
+    },
+    {
+        "id": "35db010aa5c1ce02",
+        "type": "link out",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "taotalizador de master",
+        "mode": "link",
+        "links": [
+            "109565918163ec9d"
+        ],
+        "x": 1285,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "b269a3c809e0d56b",
+        "type": "link in",
+        "z": "ef36078daea9a17d",
+        "name": "link in 9",
+        "links": [
+            "1521a32fb4529cd8",
+            "aafa0cb7eac3941f",
+            "bc980ada17198ea0",
+            "97edcdfc83c6d98b"
+        ],
+        "x": 1705,
+        "y": 740,
+        "wires": [
+            [
+                "94056f79e8d3139d"
+            ]
+        ]
+    },
+    {
+        "id": "bc980ada17198ea0",
+        "type": "link out",
+        "z": "ef36078daea9a17d",
+        "g": "377b7623888125bb",
+        "name": "data_array_influxdb",
+        "mode": "link",
+        "links": [
+            "b269a3c809e0d56b"
+        ],
+        "x": 1125,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "97edcdfc83c6d98b",
+        "type": "link out",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "data_array_influxdb",
+        "mode": "link",
+        "links": [
+            "b269a3c809e0d56b"
+        ],
+        "x": 1135,
+        "y": 1000,
+        "wires": []
     },
     {
         "id": "8323d9df1a33361f",
@@ -2274,8 +2461,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 870,
-        "y": 320,
+        "x": 1470,
+        "y": 520,
         "wires": [
             []
         ]
@@ -2293,8 +2480,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 1120,
-        "y": 320,
+        "x": 1740,
+        "y": 520,
         "wires": [
             [
                 "1efa79ebd2c0f405",
@@ -2325,12 +2512,11 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 610,
-        "y": 320,
+        "x": 1010,
+        "y": 520,
         "wires": [
             [
-                "8323d9df1a33361f",
-                "6d8f4b2c91a73e05"
+                "8323d9df1a33361f"
             ],
             []
         ]
@@ -2359,8 +2545,8 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 770,
-        "y": 460,
+        "x": 970,
+        "y": 600,
         "wires": [
             [
                 "647cec0675873d1b"
@@ -2369,41 +2555,9 @@
         ]
     },
     {
-        "id": "09e5a27e734563ec",
-        "type": "modbus-getter",
-        "z": "1cb4dead23c098a8",
-        "d": true,
-        "g": "78cb70a02104202a",
-        "name": "Discretas de falla",
-        "showStatusActivities": false,
-        "showErrors": false,
-        "showWarnings": true,
-        "logIOActivities": false,
-        "unitid": "1",
-        "dataType": "Input",
-        "adr": "20",
-        "quantity": "16",
-        "server": "c911e08c0413ede2",
-        "useIOFile": false,
-        "ioFile": "",
-        "useIOForPayload": false,
-        "emptyMsgOnFail": false,
-        "keepMsgProperties": false,
-        "delayOnStart": false,
-        "enableDeformedMessages": false,
-        "startDelayTime": "",
-        "x": 770,
-        "y": 560,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
         "id": "8cefe102fdac8f6d",
         "type": "inject",
         "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
         "name": "dut_request_timer",
         "props": [
             {
@@ -2421,12 +2575,11 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 250,
-        "y": 480,
+        "x": 150,
+        "y": 580,
         "wires": [
             [
-                "b31bf6667d291031",
-                "1aef23de6734ce8b"
+                "b31bf6667d291031"
             ]
         ]
     },
@@ -2443,8 +2596,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 950,
-        "y": 460,
+        "x": 1470,
+        "y": 600,
         "wires": [
             [
                 "c67a47dd80eae967"
@@ -2464,8 +2617,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 1180,
-        "y": 460,
+        "x": 1760,
+        "y": 600,
         "wires": [
             [
                 "19adb28d9918089a"
@@ -2479,8 +2632,8 @@
         "g": "78cb70a02104202a",
         "name": "MODBUS DUT",
         "info": "modbus DUT",
-        "x": 220,
-        "y": 240,
+        "x": 720,
+        "y": 440,
         "wires": []
     },
     {
@@ -2490,8 +2643,8 @@
         "g": "78cb70a02104202a",
         "name": "Hacia Base de Datos",
         "info": "",
-        "x": 1280,
-        "y": 240,
+        "x": 1300,
+        "y": 440,
         "wires": []
     },
     {
@@ -2514,89 +2667,11 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1360,
-        "y": 360,
+        "x": 1940,
+        "y": 560,
         "wires": [
             [
                 "a0647a319b3936f3"
-            ]
-        ]
-    },
-    {
-        "id": "a0647a319b3936f3",
-        "type": "link out",
-        "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
-        "name": "Instantaneo de master",
-        "mode": "link",
-        "links": [
-            "b93c041828bc3823",
-            "de708c5c0f55f896"
-        ],
-        "x": 1505,
-        "y": 360,
-        "wires": []
-    },
-    {
-        "id": "8a078a7eaff0c364",
-        "type": "link out",
-        "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
-        "name": "a influxdb 01",
-        "mode": "link",
-        "links": [
-            "1cea67589a3263cf",
-            "cd26eb3a7027cbfe"
-        ],
-        "x": 1505,
-        "y": 320,
-        "wires": []
-    },
-    {
-        "id": "19adb28d9918089a",
-        "type": "link out",
-        "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
-        "name": "Influxdb02",
-        "mode": "link",
-        "links": [
-            "5751df86539508c3"
-        ],
-        "x": 1425,
-        "y": 460,
-        "wires": []
-    },
-    {
-        "id": "1cea67589a3263cf",
-        "type": "link in",
-        "z": "1cb4dead23c098a8",
-        "g": "2b5552fa382df51a",
-        "name": "influxdb 01",
-        "links": [
-            "8a078a7eaff0c364"
-        ],
-        "x": 1715,
-        "y": 320,
-        "wires": [
-            [
-                "dfa3575207f1f64b"
-            ]
-        ]
-    },
-    {
-        "id": "5751df86539508c3",
-        "type": "link in",
-        "z": "1cb4dead23c098a8",
-        "g": "2b5552fa382df51a",
-        "name": "link in 4",
-        "links": [
-            "19adb28d9918089a"
-        ],
-        "x": 1715,
-        "y": 360,
-        "wires": [
-            [
-                "5ec00a6df9ac6833"
             ]
         ]
     },
@@ -2616,8 +2691,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 1,
-        "x": 1820,
-        "y": 320,
+        "x": 2430,
+        "y": 720,
         "wires": [
             [
                 "c7b42e28e57c0722"
@@ -2658,33 +2733,14 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1960,
-        "y": 320,
+        "x": 2570,
+        "y": 720,
         "wires": [
             [
-                "59fccb7d841f7b81",
                 "cf362def8dd4f244",
                 "5ec00a6df9ac6833"
             ]
         ]
-    },
-    {
-        "id": "59fccb7d841f7b81",
-        "type": "debug",
-        "z": "1cb4dead23c098a8",
-        "g": "2b5552fa382df51a",
-        "name": "debug 15",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 2150,
-        "y": 420,
-        "wires": []
     },
     {
         "id": "cf362def8dd4f244",
@@ -2696,15 +2752,14 @@
         "links": [
             "456faf88e1b3e17d"
         ],
-        "x": 2125,
-        "y": 280,
+        "x": 2735,
+        "y": 680,
         "wires": []
     },
     {
         "id": "b31bf6667d291031",
         "type": "switch",
         "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
         "name": "Habilitador modbus dut",
         "property": "dut_com_activa",
         "propertyType": "global",
@@ -2718,13 +2773,14 @@
         "checkall": "true",
         "repair": false,
         "outputs": 1,
-        "x": 510,
-        "y": 480,
+        "x": 170,
+        "y": 800,
         "wires": [
             [
-                "837f7cb7e90c79b2",
-                "9e1e9f643190ed9b",
-                "09e5a27e734563ec"
+                "457c2cada22fa2df",
+                "c11817e3a7ddc4b8",
+                "3898588c6be74e09",
+                "2d491adc2ca1e988"
             ]
         ]
     },
@@ -2737,8 +2793,8 @@
         "links": [
             "7571391c04ef4ba6"
         ],
-        "x": 955,
-        "y": 260,
+        "x": 1635,
+        "y": 460,
         "wires": [
             [
                 "b4a22130849dc2fd"
@@ -2749,6 +2805,7 @@
         "id": "1aef23de6734ce8b",
         "type": "modbus-getter",
         "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
         "name": "Yokogawa_Req",
         "showStatusActivities": true,
         "showErrors": false,
@@ -2767,12 +2824,11 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 600,
+        "x": 980,
         "y": 780,
         "wires": [
             [
-                "263f81aaa4c05a35",
-                "badf25a200ce3d99"
+                "263f81aaa4c05a35"
             ],
             []
         ]
@@ -2781,6 +2837,7 @@
         "id": "263f81aaa4c05a35",
         "type": "function",
         "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
         "name": "Transf_Endianess",
         "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
         "outputs": 1,
@@ -2789,7 +2846,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 1010,
+        "x": 1470,
         "y": 780,
         "wires": [
             [
@@ -2801,6 +2858,7 @@
         "id": "ef274969ea9148b2",
         "type": "function",
         "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
         "name": "Dato_array_influxdb",
         "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
         "outputs": 1,
@@ -2809,10 +2867,12 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 1340,
+        "x": 1720,
         "y": 780,
         "wires": [
-            []
+            [
+                "ed8e85ece7294986"
+            ]
         ]
     },
     {
@@ -2820,6 +2880,7 @@
         "type": "modbus-getter",
         "z": "1cb4dead23c098a8",
         "d": true,
+        "g": "3fbc14fc6c978a68",
         "name": "Krohne_Req",
         "showStatusActivities": false,
         "showErrors": false,
@@ -2838,10 +2899,12 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 650,
-        "y": 1020,
+        "x": 1050,
+        "y": 980,
         "wires": [
-            [],
+            [
+                "79e80b280064a3ee"
+            ],
             []
         ]
     },
@@ -2850,6 +2913,7 @@
         "type": "modbus-getter",
         "z": "1cb4dead23c098a8",
         "d": true,
+        "g": "3fbc14fc6c978a68",
         "name": "Krohne_Req",
         "showStatusActivities": false,
         "showErrors": false,
@@ -2868,77 +2932,14 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 650,
-        "y": 1080,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
-        "id": "21fbc3f53a1930ac",
-        "type": "inject",
-        "z": "1cb4dead23c098a8",
-        "d": true,
-        "name": "dut_request_timer",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "1",
-        "crontab": "",
-        "once": true,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
-        "x": 330,
-        "y": 1080,
+        "x": 1050,
+        "y": 1060,
         "wires": [
             [
-                "a3b9f686de203b5f",
-                "ed6e185062583837"
-            ]
+                "6a0ad8e70d23bd3a"
+            ],
+            []
         ]
-    },
-    {
-        "id": "badf25a200ce3d99",
-        "type": "debug",
-        "z": "1cb4dead23c098a8",
-        "name": "debug 8",
-        "active": true,
-        "tosidebar": false,
-        "console": false,
-        "tostatus": true,
-        "complete": "payload",
-        "targetType": "msg",
-        "statusVal": "payload",
-        "statusType": "auto",
-        "x": 920,
-        "y": 880,
-        "wires": []
-    },
-    {
-        "id": "6d8f4b2c91a73e05",
-        "type": "debug",
-        "z": "1cb4dead23c098a8",
-        "g": "78cb70a02104202a",
-        "name": "Micromotion_Req Debug",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 870,
-        "y": 380,
-        "wires": []
     },
     {
         "id": "5ec00a6df9ac6833",
@@ -2955,8 +2956,751 @@
         "retentionPolicyV18Flux": "",
         "org": "compass",
         "bucket": "MMBucket",
-        "x": 2160,
-        "y": 360,
+        "x": 2770,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "79e80b280064a3ee",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Transf_Endianess",
+        "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1470,
+        "y": 980,
+        "wires": [
+            [
+                "9cfce4e24d25fbb7"
+            ]
+        ]
+    },
+    {
+        "id": "9cfce4e24d25fbb7",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Dato_array_influxdb",
+        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1720,
+        "y": 980,
+        "wires": [
+            [
+                "727cc7c7f67c3604",
+                "810308526c29e595"
+            ]
+        ]
+    },
+    {
+        "id": "6a0ad8e70d23bd3a",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Transf_Endianess",
+        "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1470,
+        "y": 1060,
+        "wires": [
+            [
+                "7f3f90324dae5ca7"
+            ]
+        ]
+    },
+    {
+        "id": "7f3f90324dae5ca7",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Dato_array_influxdb",
+        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1720,
+        "y": 1060,
+        "wires": [
+            [
+                "ca10bb41b05b69f6"
+            ]
+        ]
+    },
+    {
+        "id": "5751df86539508c3",
+        "type": "link in",
+        "z": "1cb4dead23c098a8",
+        "g": "2b5552fa382df51a",
+        "name": "link in 4",
+        "links": [
+            "19adb28d9918089a",
+            "c4b77fb0e1d3b63b",
+            "ca10bb41b05b69f6",
+            "d53ab5219f0f52b9"
+        ],
+        "x": 2325,
+        "y": 760,
+        "wires": [
+            [
+                "5ec00a6df9ac6833"
+            ]
+        ]
+    },
+    {
+        "id": "19adb28d9918089a",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "Influxdb02",
+        "mode": "link",
+        "links": [
+            "5751df86539508c3"
+        ],
+        "x": 2065,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "a0647a319b3936f3",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "Instantaneo de master",
+        "mode": "link",
+        "links": [
+            "b93c041828bc3823",
+            "de708c5c0f55f896"
+        ],
+        "x": 2065,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "8a078a7eaff0c364",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "a influxdb 01",
+        "mode": "link",
+        "links": [
+            "1cea67589a3263cf",
+            "cd26eb3a7027cbfe"
+        ],
+        "x": 2065,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "1cea67589a3263cf",
+        "type": "link in",
+        "z": "1cb4dead23c098a8",
+        "g": "2b5552fa382df51a",
+        "name": "influxdb 01",
+        "links": [
+            "8a078a7eaff0c364",
+            "ed8e85ece7294986",
+            "727cc7c7f67c3604",
+            "d69c097aba64253c"
+        ],
+        "x": 2325,
+        "y": 720,
+        "wires": [
+            [
+                "dfa3575207f1f64b"
+            ]
+        ]
+    },
+    {
+        "id": "2ac0aba71794d20c",
+        "type": "change",
+        "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.d_mass_flow_rate",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1980,
+        "y": 820,
+        "wires": [
+            [
+                "69268a6cefcde474"
+            ]
+        ]
+    },
+    {
+        "id": "c4b77fb0e1d3b63b",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Influxdb02",
+        "mode": "link",
+        "links": [
+            "5751df86539508c3"
+        ],
+        "x": 2105,
+        "y": 860,
+        "wires": []
+    },
+    {
+        "id": "69268a6cefcde474",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Instantaneo de master",
+        "mode": "link",
+        "links": [
+            "b93c041828bc3823",
+            "de708c5c0f55f896"
+        ],
+        "x": 2105,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "ed8e85ece7294986",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "a influxdb 01",
+        "mode": "link",
+        "links": [
+            "1cea67589a3263cf",
+            "cd26eb3a7027cbfe"
+        ],
+        "x": 2105,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "d4870321edf38307",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Transf_Endianess",
+        "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1470,
+        "y": 860,
+        "wires": [
+            [
+                "eb336020065781bc"
+            ]
+        ]
+    },
+    {
+        "id": "eb336020065781bc",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Dato_array_influxdb",
+        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1740,
+        "y": 860,
+        "wires": [
+            [
+                "c4b77fb0e1d3b63b"
+            ]
+        ]
+    },
+    {
+        "id": "6fee28a7cfa1cdc8",
+        "type": "modbus-getter",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Pickoff yokogawa",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "unitid": "1",
+        "dataType": "HoldingRegister",
+        "adr": "284",
+        "quantity": "8",
+        "server": "c911e08c0413ede2",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 990,
+        "y": 860,
+        "wires": [
+            [
+                "d4870321edf38307"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "457c2cada22fa2df",
+        "type": "switch",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "Micromotion seleccionado",
+        "property": "datos_equipo_preparado.dut_marca",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "Micromotion",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 750,
+        "y": 580,
+        "wires": [
+            [
+                "837f7cb7e90c79b2",
+                "9e1e9f643190ed9b"
+            ]
+        ],
+        "info": "Si se elige marca micromotion deja pasar"
+    },
+    {
+        "id": "c11817e3a7ddc4b8",
+        "type": "switch",
+        "z": "1cb4dead23c098a8",
+        "g": "7c6eeeeaec9fa7e6",
+        "name": "Yokogawa seleccionado",
+        "property": "datos_equipo_preparado.dut_marca",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "Yokogawa",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 750,
+        "y": 820,
+        "wires": [
+            [
+                "1aef23de6734ce8b",
+                "6fee28a7cfa1cdc8"
+            ]
+        ],
+        "info": "Si se elige marca micromotion deja pasar"
+    },
+    {
+        "id": "3898588c6be74e09",
+        "type": "switch",
+        "z": "1cb4dead23c098a8",
+        "g": "3fbc14fc6c978a68",
+        "name": "Micromotion seleccionado",
+        "property": "datos_equipo_preparado.dut_marca",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "Krohne",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 750,
+        "y": 1020,
+        "wires": [
+            [
+                "a3b9f686de203b5f",
+                "ed6e185062583837"
+            ]
+        ],
+        "info": "Si se elige marca micromotion deja pasar"
+    },
+    {
+        "id": "d8114362ffdc89f2",
+        "type": "modbus-getter",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Krohne_Req",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "unitid": "1",
+        "dataType": "InputRegister",
+        "adr": "30002",
+        "quantity": "8",
+        "server": "c911e08c0413ede2",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 1050,
+        "y": 1180,
+        "wires": [
+            [
+                "2c0f3066f6d8dc5d"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "e410905d0a96fa85",
+        "type": "modbus-getter",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Krohne_Req",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "unitid": "1",
+        "dataType": "InputRegister",
+        "adr": "32100",
+        "quantity": "4",
+        "server": "c911e08c0413ede2",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 1050,
+        "y": 1260,
+        "wires": [
+            [
+                "0ef685991df2f436"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "2c0f3066f6d8dc5d",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Transf_Endianess",
+        "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1450,
+        "y": 1180,
+        "wires": [
+            [
+                "4da736b13a042f44"
+            ]
+        ]
+    },
+    {
+        "id": "4da736b13a042f44",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Dato_array_influxdb",
+        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1720,
+        "y": 1180,
+        "wires": [
+            [
+                "d69c097aba64253c",
+                "0c16b99774bc18cd"
+            ]
+        ]
+    },
+    {
+        "id": "0ef685991df2f436",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Transf_Endianess",
+        "func": "const raw = msg.payload;\n\nif (!Array.isArray(raw) || raw.length < 2) {\n    node.warn(\"Payload no es un arreglo válido o contiene menos de 2 registros.\");\n    return null;\n}\n\nconst floats = [];\nconst buf = Buffer.allocUnsafe(4);\n\nfor (let i = 0; i < raw.length - 1; i += 2) {\n    // 1. Big-Endian / ABCD (Estándar Motorol/Modbus clásico)\n    //buf.writeUInt16BE(raw[i], 0);\n    //buf.writeUInt16BE(raw[i + 1], 2);\n    //floats.push(buf.readFloatBE(0));\n\n    // 2. Little-Endian / DCBA (Estándar Intel puro)\n    // buf.writeUInt16LE(raw[i], 0);\n    // buf.writeUInt16LE(raw[i + 1], 2);\n    // floats.push(buf.readFloatLE(0));\n\n    // 3. Mid-Big-Endian / CDAB (Word Swap / Modicon Float)\n     buf.writeUInt16BE(raw[i + 1], 0);\n     buf.writeUInt16BE(raw[i], 2);\n     floats.push(buf.readFloatBE(0));\n\n    // 4. Mid-Little-Endian / BADC (Byte Swap)\n    // buf.writeUInt16LE(raw[i + 1], 0);\n    // buf.writeUInt16LE(raw[i], 2);\n    // floats.push(buf.readFloatLE(0));\n}\n\nmsg.payload = floats;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1450,
+        "y": 1260,
+        "wires": [
+            [
+                "b7bd3810a7443b18"
+            ]
+        ]
+    },
+    {
+        "id": "b7bd3810a7443b18",
+        "type": "function",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Dato_array_influxdb",
+        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1740,
+        "y": 1260,
+        "wires": [
+            [
+                "d53ab5219f0f52b9"
+            ]
+        ]
+    },
+    {
+        "id": "2d491adc2ca1e988",
+        "type": "switch",
+        "z": "1cb4dead23c098a8",
+        "g": "de25905ee3fbeab4",
+        "name": "EH seleccionado",
+        "property": "datos_equipo_preparado.dut_marca",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "EH",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 730,
+        "y": 1220,
+        "wires": [
+            [
+                "d8114362ffdc89f2",
+                "e410905d0a96fa85"
+            ]
+        ],
+        "info": "Si se elige marca micromotion deja pasar"
+    },
+    {
+        "id": "810308526c29e595",
+        "type": "change",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.d_mass_flow_rate",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1980,
+        "y": 1020,
+        "wires": [
+            [
+                "4f1512dc9bce1168"
+            ]
+        ]
+    },
+    {
+        "id": "ca10bb41b05b69f6",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Influxdb02",
+        "mode": "link",
+        "links": [
+            "5751df86539508c3"
+        ],
+        "x": 2125,
+        "y": 1060,
+        "wires": []
+    },
+    {
+        "id": "4f1512dc9bce1168",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "Instantaneo de master",
+        "mode": "link",
+        "links": [
+            "b93c041828bc3823",
+            "de708c5c0f55f896"
+        ],
+        "x": 2125,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "727cc7c7f67c3604",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "3fbc14fc6c978a68",
+        "name": "a influxdb 01",
+        "mode": "link",
+        "links": [
+            "1cea67589a3263cf",
+            "cd26eb3a7027cbfe"
+        ],
+        "x": 2125,
+        "y": 980,
+        "wires": []
+    },
+    {
+        "id": "0c16b99774bc18cd",
+        "type": "change",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.d_mass_flow_rate",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 2000,
+        "y": 1220,
+        "wires": [
+            [
+                "9aeb3a620f2f7d7c"
+            ]
+        ]
+    },
+    {
+        "id": "d53ab5219f0f52b9",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Influxdb02",
+        "mode": "link",
+        "links": [
+            "5751df86539508c3"
+        ],
+        "x": 2125,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "9aeb3a620f2f7d7c",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "Instantaneo de master",
+        "mode": "link",
+        "links": [
+            "b93c041828bc3823",
+            "de708c5c0f55f896"
+        ],
+        "x": 2125,
+        "y": 1220,
+        "wires": []
+    },
+    {
+        "id": "d69c097aba64253c",
+        "type": "link out",
+        "z": "1cb4dead23c098a8",
+        "d": true,
+        "g": "de25905ee3fbeab4",
+        "name": "a influxdb 01",
+        "mode": "link",
+        "links": [
+            "1cea67589a3263cf",
+            "cd26eb3a7027cbfe"
+        ],
+        "x": 2125,
+        "y": 1180,
         "wires": []
     },
     {
@@ -3068,6 +3812,13 @@
                 "type": "text",
                 "required": false,
                 "rows": null
+            },
+            {
+                "label": "Marca_dut",
+                "key": "dut_marca",
+                "type": "dropdown",
+                "required": false,
+                "rows": null
             }
         ],
         "formValue": {
@@ -3084,7 +3835,8 @@
             "tolerance_pct": "",
             "dut_com": "",
             "dut_modID": "",
-            "dut_pulsos": ""
+            "dut_pulsos": "",
+            "dut_marca": ""
         },
         "payload": "",
         "submit": "INGRESAR",
@@ -3150,9 +3902,29 @@
                 "dropdown": "dut_com",
                 "value": "3",
                 "label": "Modbus"
+            },
+            {
+                "dropdown": "dut_marca",
+                "value": "Micromotion",
+                "label": "Micromotion"
+            },
+            {
+                "dropdown": "dut_marca",
+                "value": "EH",
+                "label": "EH"
+            },
+            {
+                "dropdown": "dut_marca",
+                "value": "Yokogawa",
+                "label": "Yokogawa"
+            },
+            {
+                "dropdown": "dut_marca",
+                "value": "Krohne",
+                "label": "Krohne"
             }
         ],
-        "x": 210,
+        "x": 190,
         "y": 180,
         "wires": [
             [
@@ -3167,37 +3939,21 @@
         "z": "688821c93960d537",
         "g": "a26d221f895f83c0",
         "name": "function 1",
-        "func": "const p = msg.payload;\n\n// Solo guardamos los datos del equipo configurado (sin arrancar aún)\nconst datosEquipo = {\n    patron: p.patron_select,\n    dut_tag: p.dut_tag,\n    dut_sn: p.dut_sn,\n    dut_model: p.dut_model,\n    dut_diam: p.dut_dn,\n    dut_unit: p.dut_unit,\n    dut_qmax: parseFloat(p.q_max) || 0,\n    dut_tol: parseFloat(p.tolerance_pct) || 0,\n    dut_com: parseFloat(p.dut_com) || 0\n};\n\n// Guardar en el flujo como \"datos listos\"\nglobal.set('datos_equipo_preparado', datosEquipo);\nglobal.set('test_running', false); // Asegura que no arranque solo\n\n// Opcional: mostrar estos datos en la tabla para que el operario los revise\nmsg.payload = datosEquipo;\nreturn msg;",
+        "func": "const p = msg.payload;\n\n// Solo guardamos los datos del equipo configurado (sin arrancar aún)\nconst datosEquipo = {\n    patron: p.patron_select,\n    dut_tag: p.dut_tag,\n    dut_sn: p.dut_sn,\n    dut_model: p.dut_model,\n    dut_diam: p.dut_dn,\n    dut_unit: p.dut_unit,\n    dut_qmax: parseFloat(p.q_max) || 0,\n    dut_tol: parseFloat(p.tolerance_pct) || 0,\n    dut_com: parseFloat(p.dut_com) || 0,\n    dut_marca: p.dut_marca || \"\"\n};\n\n// Guardar en el flujo como \"datos listos\"\nglobal.set('datos_equipo_preparado', datosEquipo);\nglobal.set('test_running', false); // Asegura que no arranque solo\n\n// Opcional: mostrar estos datos en la tabla para que el operario los revise\nmsg.payload = datosEquipo;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 460,
+        "x": 440,
         "y": 180,
         "wires": [
             [
-                "ad2bef6b3706156b"
+                "70c1889965a254a2"
             ]
-        ]
-    },
-    {
-        "id": "ad2bef6b3706156b",
-        "type": "debug",
-        "z": "688821c93960d537",
-        "g": "a26d221f895f83c0",
-        "name": "debug 3",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 720,
-        "y": 180,
-        "wires": []
+        ],
+        "info": "Hacemos globales los nombres y propiedades del dut"
     },
     {
         "id": "8876c1be86e3142c",
@@ -3554,14 +4310,14 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<style>\n    @media print {\n        * {\n            -webkit-print-color-adjust: exact !important;\n            print-color-adjust: exact !important;\n        }\n\n        md-toolbar,\n        .md-toolbar-tools,\n        header,\n        nav,\n        .no-print {\n            display: none !important;\n        }\n\n        md-content,\n        body,\n        html,\n        .nr-dashboard-theme {\n            background: #ffffff !important;\n            padding: 0 !important;\n            margin: 0 !important;\n            height: auto !important;\n            overflow: visible !important;\n        }\n\n        .nr-dashboard-cardpanel,\n        md-card {\n            border: none !important;\n            box-shadow: none !important;\n            padding: 0 !important;\n            margin: 0 !important;\n        }\n\n        .reporte-contenedor {\n            box-shadow: none !important;\n            border: 1px solid #777 !important;\n            padding: 10px !important;\n            width: 100% !important;\n            max-width: 100% !important;\n            margin: 0 !important;\n        }\n\n        .seccion {\n            page-break-inside: avoid;\n        }\n\n        @page {\n            margin: 10mm;\n            size: auto;\n        }\n    }\n\n    .reporte-contenedor {\n        background: #ffffff;\n        width: 100%;\n        max-width: 100%;\n        margin: 0;\n        padding: 16px;\n        box-sizing: border-box;\n        font-family: Arial, sans-serif;\n        color: #111111;\n        font-size: 11px;\n        border: 1px solid #cccccc;\n    }\n\n    .encabezado {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        border-bottom: 2px solid #005a9c;\n        padding-bottom: 6px;\n        margin-bottom: 10px;\n    }\n\n    .marca-empresa {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n\n    .marca-empresa img {\n        height: 24px;\n        width: auto;\n        object-fit: contain;\n    }\n\n    .marca-empresa span {\n        font-size: 13px;\n        font-weight: bold;\n        color: #222222;\n    }\n\n    .encabezado h2 {\n        margin: 0;\n        color: #005a9c;\n        font-size: 15px;\n    }\n\n    .seccion-titulo {\n        background: #005a9c !important;\n        color: #ffffff !important;\n        padding: 4px 8px;\n        font-size: 11px;\n        font-weight: bold;\n        margin-top: 8px;\n        margin-bottom: 4px;\n    }\n\n    .tabla-datos {\n        width: 100%;\n        border-collapse: collapse;\n        margin-bottom: 4px;\n    }\n\n    .tabla-datos th,\n    .tabla-datos td {\n        border: 1px solid #777777 !important;\n        padding: 4px 6px;\n        text-align: left;\n    }\n\n    .tabla-datos th {\n        background: #eaeaea !important;\n        font-weight: bold;\n        width: 25%;\n    }\n\n    .tabla-datos td {\n        width: 25%;\n    }\n\n    .btn-print {\n        background: #005a9c;\n        color: #ffffff;\n        border: none;\n        padding: 6px 12px;\n        border-radius: 4px;\n        cursor: pointer;\n        font-size: 11px;\n        margin-bottom: 8px;\n    }\n</style>\n\n<div class=\"reporte-contenedor\">\n    <button class=\"no-print btn-print\" onclick=\"window.print()\">Imprimir / Guardar PDF</button>\n\n    <div class=\"encabezado\">\n        <div class=\"marca-empresa\">\n            <img src=\"data:image/png;base64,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AAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgML9H1sjFoJYJYNzAAAAAElFTkSuQmCC\" alt=\"Logo\">\n            <span>Leandro N. Alem 320, R8324 Cipolletti, Río Negro </span>\n        </div>\n        <h2>Reporte de Calibración de Caudalímetro</h2>\n    </div>\n\n    <div class=\"seccion\">\n        <div class=\"seccion-titulo\">Información del Instrumento (DUT)</div>\n        <table class=\"tabla-datos\">\n            <tr>\n                <th>Fecha y Hora</th>\n                <td id=\"fecha-reporte\"></td>\n                <th>Diámetro Nominal (DN)</th>\n                <td>{{msg.payload.dut_diam}}</td>\n            </tr>\n            <tr>\n                <th>Tag</th>\n                <td>{{msg.payload.dut_tag}}</td>\n                <th>Unidad de Medida</th>\n                <td>{{msg.payload.dut_unit}}</td>\n            </tr>\n            <tr>\n                <th>Modelo</th>\n                <td>{{msg.payload.dut_model}}</td>\n                <th>Caudal Máximo (Qmax)</th>\n                <td>{{msg.payload.dut_qmax}}</td>\n            </tr>\n            <tr>\n                <th>Número de Serie</th>\n                <td>{{msg.payload.dut_sn}}</td>\n                <th>Tolerancia Admisible</th>\n                <td>± {{msg.payload.dut_tol}} %</td>\n            </tr>\n            <tr>\n                <th>Patrón de Referencia</th>\n                <td>{{msg.payload.patron}}</td>\n                <th>Comunicación / Interfaz</th>\n                <td>{{msg.payload.dut_com}}</td>\n            </tr>\n        </table>\n    </div>\n\n    <div class=\"seccion\">\n        <div class=\"seccion-titulo\">2. Condiciones del Ensayo y Trazabilidad Patrón</div>\n        <table class=\"tabla-datos\">\n            <tr>\n                <th>Patrón de Referencia</th>\n                <td>{{msg.payload.patron}}</td>\n                <th>Certificado Patrón</th>\n                <td>{{msg.payload.patron_cert || 'MET-13382'}}</td>\n            </tr>\n            <tr>\n                <th>Fluido de Ensayo</th>\n                <td>Agua</td>\n                <th>Densidad Media</th>\n                <td>{{msg.payload.densidad || '0.9985'}} g/cm³</td>\n            </tr>\n            <tr>\n                <th>Temperatura Fluido</th>\n                <td>{{msg.payload.temp_fluido || '21.5'}} °C</td>\n                <th>Presión de Línea</th>\n                <td>{{msg.payload.presion || '1.8'}} bar</td>\n            </tr>\n            <tr>\n                <th>Temp. Ambiente / Humedad</th>\n                <td>{{msg.payload.temp_amb || '22'}} °C / {{msg.payload.humedad || '55'}} %</td>\n                <th>Procedimiento (POE)</th>\n                <td>{{msg.payload.poe || 'POE-CAL-04'}}</td>\n            </tr>\n        </table>\n    </div>\n\n    <div class=\"seccion\">\n        <div class=\"seccion-titulo\">3. Mediciones y Resultados del Batch</div>\n        <table class=\"tabla-datos\" style=\"text-align: center;\">\n            <tr style=\"background: #eaeaea;\">\n                <th style=\"text-align: center; width: 15%;\">Corrida</th>\n                <th style=\"text-align: center; width: 22%;\">Patrón [m3]</th>\n                <th style=\"text-align: center; width: 22%;\">Indicación DUT [m3]</th>\n                <th style=\"text-align: center; width: 20%;\">Error Abs. [m3]</th>\n                <th style=\"text-align: center; width: 21%;\">Error Relativo [%]</th>\n            </tr>\n            <tr>\n                <td style=\"text-align: center;\">1</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_master || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_dut || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.err_abs || '0.000'}}</td>\n                <td style=\"text-align: center;\"><b>{{msg.payload.err_rel || '0.00'}} %</b></td>\n            </tr>\n            <tr>\n                <td style=\"text-align: center;\">2</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_master || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_dut || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.err_abs || '0.000'}}</td>\n                <td style=\"text-align: center;\"><b>{{msg.payload.err_rel || '0.00'}} %</b></td>\n            </tr>\n            <tr>\n                <td style=\"text-align: center;\">3</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_master || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.net_dut || '0.000'}}</td>\n                <td style=\"text-align: center;\">{{msg.payload.err_abs || '0.000'}}</td>\n                <td style=\"text-align: center;\"><b>{{msg.payload.err_rel || '0.00'}} %</b></td>\n            </tr>\n        </table>\n    </div>\n</div>\n\n<script>\n    document.getElementById(\"fecha-reporte\").innerText = new Date().toLocaleString('es-AR');\n</script>",
+        "format": "<style>\n    @media print {\n        * {\n            -webkit-print-color-adjust: exact !important;\n            print-color-adjust: exact !important;\n        }\n\n        md-toolbar,\n        .md-toolbar-tools,\n        header,\n        nav,\n        .no-print {\n            display: none !important;\n        }\n\n        md-content,\n        body,\n        html,\n        .nr-dashboard-theme {\n            background: #ffffff !important;\n            padding: 0 !important;\n            margin: 0 !important;\n            height: auto !important;\n            overflow: visible !important;\n        }\n\n        .nr-dashboard-cardpanel,\n        md-card {\n            border: none !important;\n            box-shadow: none !important;\n            padding: 0 !important;\n            margin: 0 !important;\n        }\n\n        .reporte-contenedor {\n            box-shadow: none !important;\n            border: 1px solid #777 !important;\n            padding: 10px !important;\n            width: 100% !important;\n            max-width: 100% !important;\n            margin: 0 !important;\n        }\n\n        .seccion {\n            page-break-inside: avoid;\n        }\n\n        @page {\n            margin: 10mm;\n            size: auto;\n        }\n    }\n\n    .reporte-contenedor {\n        background: #ffffff;\n        width: 100%;\n        max-width: 100%;\n        margin: 0;\n        padding: 16px;\n        box-sizing: border-box;\n        font-family: Arial, sans-serif;\n        color: #111111;\n        font-size: 11px;\n        border: 1px solid #cccccc;\n    }\n\n    .encabezado {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        border-bottom: 2px solid #005a9c;\n        padding-bottom: 6px;\n        margin-bottom: 10px;\n    }\n\n    .marca-empresa {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n\n    .marca-empresa img {\n        height: 24px;\n        width: auto;\n        object-fit: contain;\n    }\n\n    .marca-empresa span {\n        font-size: 13px;\n        font-weight: bold;\n        color: #222222;\n    }\n\n    .encabezado h2 {\n        margin: 0;\n        color: #005a9c;\n        font-size: 15px;\n    }\n\n    .seccion-titulo {\n        background: #005a9c !important;\n        color: #ffffff !important;\n        padding: 4px 8px;\n        font-size: 11px;\n        font-weight: bold;\n        margin-top: 8px;\n        margin-bottom: 4px;\n    }\n\n    .tabla-datos {\n        width: 100%;\n        border-collapse: collapse;\n        margin-bottom: 4px;\n    }\n\n    .tabla-datos th,\n    .tabla-datos td {\n        border: 1px solid #777777 !important;\n        padding: 4px 6px;\n        text-align: left;\n    }\n\n    .tabla-datos th {\n        background: #eaeaea !important;\n        font-weight: bold;\n        width: 25%;\n    }\n\n    .tabla-datos td {\n        width: 25%;\n    }\n\n    .btn-print {\n        background: #005a9c;\n        color: #ffffff;\n        border: none;\n        padding: 6px 12px;\n        border-radius: 4px;\n        cursor: pointer;\n        font-size: 11px;\n        margin-bottom: 8px;\n    }\n</style>\n\n<div class=\"reporte-contenedor\">\n    <button class=\"no-print btn-print\" onclick=\"window.print()\">Imprimir / Guardar PDF</button>\n\n    <div class=\"encabezado\">\n        <div class=\"marca-empresa\">\n            <img src=\"data:image/png;base64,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AAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgMIJigEAAAAACicoBgAAAAAonKAYAAAAAKBwgmIAAAAAgML9H1sjFoJYJYNzAAAAAElFTkSuQmCC\" alt=\"Logo\">\n            <span>Leandro N. Alem 320, R8324 Cipolletti, Río Negro </span>\n        </div>\n        <h2>Reporte de Calibración de Caudalímetro</h2>\n    </div>\n\n    <div class=\"seccion\">\n        <div class=\"seccion-titulo\">Información del Instrumento (DUT)</div>\n        <table class=\"tabla-datos\">\n            <tr>\n                <th>Fecha y Hora</th>\n                <td id=\"fecha-reporte\"></td>\n                <th>Diámetro Nominal (DN)</th>\n                <td>{{msg.payload.dut_diam}}</td>\n            </tr>\n            <tr>\n                <th>Tag</th>\n                <td>{{msg.payload.dut_tag}}</td>\n                <th>Unidad de Medida</th>\n                <td>{{msg.payload.dut_unit}}</td>\n            </tr>\n            <tr>\n                <th>Modelo</th>\n                <td>{{msg.payload.dut_model}}</td>\n                <th>Caudal Máximo (Qmax)</th>\n                <td>{{msg.payload.dut_qmax}}</td>\n            </tr>\n            <tr>\n                <th>Número de Serie</th>\n                <td>{{msg.payload.dut_sn}}</td>\n                <th>Tolerancia Admisible</th>\n                <td>± {{msg.payload.dut_tol}} %</td>\n            </tr>\n            <tr>\n                <th>Patrón de Referencia</th>\n                <td>{{msg.payload.patron}}</td>\n                <th>Comunicación / Interfaz</th>\n                <td>{{msg.payload.dut_com}}</td>\n            </tr>\n        </table>\n    </div>\n\n    <div class=\"seccion\">\n        <div class=\"seccion-titulo\">2. Condiciones del Ensayo y Trazabilidad Patrón</div>\n        <table class=\"tabla-datos\">\n            <tr>\n                <th>Patrón de Referencia</th>\n                <td>{{msg.payload.patron}}</td>\n                <th>Certificado Patrón</th>\n                <td>{{msg.payload.patron_cert || 'MET-13382'}}</td>\n            </tr>\n            <tr>\n                <th>Fluido de Ensayo</th>\n                <td>Agua</td>\n                <th>Densidad Media</th>\n                <td>{{msg.payload.densidad || '0.9985'}} g/cm³</td>\n            </tr>\n            <tr>\n                <th>Temperatura Fluido</th>\n                <td>{{msg.payload.temp_fluido || '21.5'}} °C</td>\n                <th>Presión de Línea</th>\n                <td>{{msg.payload.presion || '1.8'}} bar</td>\n            </tr>\n            <tr>\n                <th>Temp. Ambiente / Humedad</th>\n                <td>{{msg.payload.temp_amb || '22'}} °C / {{msg.payload.humedad || '55'}} %</td>\n                <th>Procedimiento (POE)</th>\n                <td>{{msg.payload.poe || 'POE-CAL-04'}}</td>\n            </tr>\n        </table>\n    </div>\n\n    \n</div>\n\n<script>\n    document.getElementById(\"fecha-reporte\").innerText = new Date().toLocaleString('es-AR');\n</script>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 1100,
-        "y": 260,
+        "x": 1380,
+        "y": 280,
         "wires": [
             []
         ]
@@ -3573,8 +4329,8 @@
         "g": "4eaf2bb4f3531e3b",
         "name": "salida certificado",
         "info": "Salida de documento certificado\n",
-        "x": 1100,
-        "y": 160,
+        "x": 1380,
+        "y": 180,
         "wires": []
     },
     {
@@ -3611,7 +4367,11 @@
         "name": "link in 1",
         "links": [
             "a0647a319b3936f3",
-            "a537bb7a522aad7b"
+            "a537bb7a522aad7b",
+            "69268a6cefcde474",
+            "4f1512dc9bce1168",
+            "9aeb3a620f2f7d7c",
+            "4cfd9fd8430efaff"
         ],
         "x": 305,
         "y": 1120,
@@ -3643,7 +4403,7 @@
         "mobileBreakpointType": "defaults",
         "action": "replace",
         "className": "",
-        "x": 730,
+        "x": 710,
         "y": 220,
         "wires": [
             []
@@ -3708,7 +4468,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 460,
+        "x": 440,
         "y": 240,
         "wires": [
             [
@@ -3856,7 +4616,11 @@
         "name": "link in 6",
         "links": [
             "a0647a319b3936f3",
-            "a537bb7a522aad7b"
+            "a537bb7a522aad7b",
+            "69268a6cefcde474",
+            "4f1512dc9bce1168",
+            "9aeb3a620f2f7d7c",
+            "4cfd9fd8430efaff"
         ],
         "x": 365,
         "y": 1280,
@@ -3966,7 +4730,8 @@
         "g": "fada5b59fe77f576",
         "name": "link in 7",
         "links": [
-            "99f11d91a0a33f49"
+            "99f11d91a0a33f49",
+            "35db010aa5c1ce02"
         ],
         "x": 305,
         "y": 1080,
@@ -4048,13 +4813,12 @@
         "rawOutput": false,
         "precision": "",
         "retentionPolicy": "",
-        "org": "mi-organizacion",
+        "org": "compass",
         "x": 570,
         "y": 460,
         "wires": [
             [
-                "923d103bb2ac367d",
-                "c6531f47511338e7"
+                "923d103bb2ac367d"
             ]
         ]
     },
@@ -4064,7 +4828,7 @@
         "z": "688821c93960d537",
         "g": "856376361a680789",
         "name": "influxdb solicitud",
-        "func": "const datosEquipo = global.get(\"datos_equipo_preparado\") || {};\nconst testId = msg.test_id || global.get(\"current_test_id\") || datosEquipo.test_id;\n\nif (!testId) {\n    node.warn(\"No hay current_test_id activo para generar el certificado.\");\n    return null;\n}\n\nmsg.query = `\nbase = from(bucket: \"mi-bucket\")\n  |> range(start: -7d)\n  |> filter(fn: (r) => r.test_id == \"${testId}\")\n\ncorridas = base\n  |> filter(fn: (r) => exists r.corrida and r.corrida != \"0\")\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\" or r._measurement == \"d_micromotion_800\")\n  |> filter(fn: (r) => r._field == \"volume_total\" or r._field == \"d_volume_total\")\n  |> group(columns: [\"corrida\", \"_field\"])\n  |> spread()\n  |> yield(name: \"corridas\")\n\ncondiciones = base\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\")\n  |> filter(fn: (r) => r._field == \"temperature\" or r._field == \"density\")\n  |> group(columns: [\"_field\"])\n  |> mean()\n  |> yield(name: \"condiciones\")\n`;\nreturn msg;",
+        "func": "const datosEquipo = global.get(\"datos_equipo_preparado\") || {};\nconst testId = msg.test_id || global.get(\"current_test_id\") || datosEquipo.test_id;\n\nif (!testId) {\n    node.warn(\"No hay current_test_id activo para generar el certificado.\");\n    return null;\n}\n\nmsg.query = `\nbase = from(bucket: \"MMBucket\")\n  |> range(start: -7d)\n  |> filter(fn: (r) => r.test_id == \"${testId}\")\n\ncorridas = base\n  |> filter(fn: (r) => exists r.corrida and r.corrida != \"0\")\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\" or r._measurement == \"d_micromotion_800\")\n  |> filter(fn: (r) => r._field == \"volume_total\" or r._field == \"d_volume_total\")\n  |> group(columns: [\"corrida\", \"_field\"])\n  |> spread()\n  |> yield(name: \"corridas\")\n\ncondiciones = base\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\")\n  |> filter(fn: (r) => r._field == \"temperature\" or r._field == \"density\")\n  |> group(columns: [\"_field\"])\n  |> mean()\n  |> yield(name: \"condiciones\")\n`;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -4099,23 +4863,6 @@
                 "615b2e9e5f72e805"
             ]
         ]
-    },
-    {
-        "id": "c6531f47511338e7",
-        "type": "debug",
-        "z": "688821c93960d537",
-        "g": "856376361a680789",
-        "name": "debug 16",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 760,
-        "y": 520,
-        "wires": []
     },
     {
         "id": "e1ae7775cc80ab7d",
@@ -4178,19 +4925,29 @@
         "z": "688821c93960d537",
         "g": "202a736bb43f7e23",
         "name": "",
-        "property": "msg.fin_ensayo",
+        "property": "fin_ensayo",
         "propertyType": "msg",
         "rules": [
             {
-                "t": "true"
+                "t": "lt",
+                "v": "3",
+                "vt": "num"
+            },
+            {
+                "t": "eq",
+                "v": "3",
+                "vt": "num"
             }
         ],
         "checkall": "true",
         "repair": false,
-        "outputs": 1,
+        "outputs": 2,
         "x": 870,
         "y": 1660,
         "wires": [
+            [
+                "1bcb75df62788479"
+            ],
             [
                 "13e14df4ca829a0b"
             ]
@@ -4201,7 +4958,7 @@
         "type": "delay",
         "z": "688821c93960d537",
         "g": "202a736bb43f7e23",
-        "name": "",
+        "name": "Delay para certificado 5s",
         "pauseType": "delay",
         "timeout": "5",
         "timeoutUnits": "seconds",
@@ -4214,8 +4971,8 @@
         "drop": false,
         "allowrate": false,
         "outputs": 1,
-        "x": 1040,
-        "y": 1660,
+        "x": 1090,
+        "y": 1720,
         "wires": [
             [
                 "07365959a512317a"
@@ -4232,8 +4989,8 @@
         "links": [
             "d9b6fc048665472e"
         ],
-        "x": 1155,
-        "y": 1660,
+        "x": 1145,
+        "y": 1720,
         "wires": []
     },
     {
@@ -4331,6 +5088,84 @@
         "x": 1160,
         "y": 1560,
         "wires": []
+    },
+    {
+        "id": "1bcb75df62788479",
+        "type": "delay",
+        "z": "688821c93960d537",
+        "g": "202a736bb43f7e23",
+        "name": "tiempo entre corrida 30s",
+        "pauseType": "delay",
+        "timeout": "30",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 1090,
+        "y": 1640,
+        "wires": [
+            [
+                "4253734ddc6b6982"
+            ]
+        ]
+    },
+    {
+        "id": "99746c5c5c370e97",
+        "type": "inject",
+        "z": "688821c93960d537",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "null",
+        "payloadType": "msg",
+        "x": 730,
+        "y": 360,
+        "wires": [
+            [
+                "6418974f0781e406",
+                "615b2e9e5f72e805"
+            ]
+        ]
+    },
+    {
+        "id": "70c1889965a254a2",
+        "type": "change",
+        "z": "688821c93960d537",
+        "g": "a26d221f895f83c0",
+        "name": "Patron seleccionado",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.patron",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 740,
+        "y": 120,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "d33d99b6ab45076d",
@@ -4504,7 +5339,8 @@
         "g": "7da3d4960bf44482",
         "name": "link in 3",
         "links": [
-            "aafa0cb7eac3941f"
+            "aafa0cb7eac3941f",
+            "1521a32fb4529cd8"
         ],
         "x": 315,
         "y": 180,
@@ -4772,7 +5608,10 @@
         "g": "aaba096cbbc20159",
         "name": "link in 5",
         "links": [
-            "8a078a7eaff0c364"
+            "8a078a7eaff0c364",
+            "ed8e85ece7294986",
+            "727cc7c7f67c3604",
+            "d69c097aba64253c"
         ],
         "x": 315,
         "y": 380,
@@ -5258,7 +6097,7 @@
         "z": "afa7a4fe4e63ed28",
         "g": "0fb1a36c98a709b9",
         "name": "debug 6",
-        "active": true,
+        "active": false,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
