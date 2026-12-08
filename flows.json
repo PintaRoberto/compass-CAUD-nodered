@@ -64,27 +64,6 @@
         "h": 402
     },
     {
-        "id": "06615a33c2fb868f",
-        "type": "group",
-        "z": "ef36078daea9a17d",
-        "name": "MB a PLC",
-        "style": {
-            "label": true
-        },
-        "nodes": [
-            "b979503897a49bb5",
-            "85c309c87e41f79a",
-            "524adcaddba192fb",
-            "0a0f8e1e1fc9956e",
-            "b730b3cc107bcdb6",
-            "f4df22b7e1905c1a"
-        ],
-        "x": 1674,
-        "y": 19,
-        "w": 452,
-        "h": 282
-    },
-    {
         "id": "0ea913df86e0cd50",
         "type": "group",
         "z": "ef36078daea9a17d",
@@ -128,8 +107,8 @@
             "c476b2d989a20fb7",
             "d65b64433e81884e"
         ],
-        "x": 2194,
-        "y": 39,
+        "x": 834,
+        "y": 19,
         "w": 572,
         "h": 82
     },
@@ -156,12 +135,13 @@
             "19adb28d9918089a",
             "a0647a319b3936f3",
             "8a078a7eaff0c364",
-            "457c2cada22fa2df"
+            "457c2cada22fa2df",
+            "98bff3f9f479d06e"
         ],
         "x": 614,
-        "y": 399,
-        "w": 1492,
-        "h": 242
+        "y": 279,
+        "w": 1532,
+        "h": 362
     },
     {
         "id": "2b5552fa382df51a",
@@ -300,7 +280,7 @@
         ],
         "x": 254,
         "y": 1459,
-        "w": 992,
+        "w": 1032,
         "h": 302
     },
     {
@@ -356,12 +336,16 @@
             "923d103bb2ac367d",
             "e1ae7775cc80ab7d",
             "615b2e9e5f72e805",
-            "d9b6fc048665472e"
+            "d9b6fc048665472e",
+            "7b590551942935e7",
+            "ad8087144b613ade",
+            "df9e7ae2565363ea",
+            "cdc86a43c143130b"
         ],
-        "x": 54,
-        "y": 419,
-        "w": 1212,
-        "h": 142
+        "x": 34,
+        "y": 359,
+        "w": 1232,
+        "h": 282
     },
     {
         "id": "7da3d4960bf44482",
@@ -426,16 +410,13 @@
             "4a5a42b598536b75",
             "fce8a508431859e1",
             "a04238da95bfc83f",
-            "1a9fd0a0e2f45f5e",
-            "582cc9e8e659dff6",
-            "50cc8921db5a24c3",
             "73c5d09c4181e917",
             "53ff0de082d8e37f"
         ],
         "x": 274,
-        "y": 539,
-        "w": 852,
-        "h": 282
+        "y": 559,
+        "w": 932,
+        "h": 262
     },
     {
         "id": "9bb85c4925fb34a3",
@@ -462,11 +443,12 @@
             "1521a32fb4529cd8",
             "f8405bdd3be48b50",
             "35db010aa5c1ce02",
-            "97edcdfc83c6d98b"
+            "97edcdfc83c6d98b",
+            "cf8040053a687ed1"
         ],
         "x": 34,
         "y": 719,
-        "w": 1292,
+        "w": 1572,
         "h": 402
     },
     {
@@ -566,85 +548,31 @@
             "d4f4a9ae0bcadded",
             "f8efd5ceea5c8303"
         ],
-        "x": 1034,
-        "y": 139,
+        "x": 1794,
+        "y": 859,
         "w": 432,
         "h": 82
     },
     {
-        "id": "ea10aa6588c44835",
-        "type": "modbus-client",
-        "name": "usbserial",
-        "clienttype": "simpleser",
-        "bufferCommands": true,
-        "stateLogEnabled": false,
-        "queueLogEnabled": false,
-        "failureLogEnabled": true,
-        "tcpHost": "127.0.0.1",
-        "tcpPort": 502,
-        "tcpType": "DEFAULT",
-        "serialPort": "/dev/ttyUSB0",
-        "serialType": "RTU",
-        "serialBaudrate": 9600,
-        "serialDatabits": 8,
-        "serialStopbits": 1,
-        "serialParity": "none",
-        "serialConnectionDelay": 100,
-        "serialAsciiResponseStartDelimiter": "0x3A",
-        "unit_id": 1,
-        "commandDelay": 1,
-        "clientTimeout": 1000,
-        "reconnectOnTimeout": true,
-        "reconnectTimeout": 2000,
-        "parallelUnitIdsAllowed": true,
-        "showErrors": false,
-        "showWarnings": true,
-        "showLogs": true
-    },
-    {
-        "id": "11cd42877cabcee9",
-        "type": "influxdb",
-        "hostname": "127.0.0.1",
-        "port": 8086,
-        "protocol": "http",
-        "database": "database",
-        "name": "influx",
-        "usetls": false,
-        "tls": "",
-        "influxdbVersion": "2.0",
-        "url": "http://192.168.233.132:8086",
-        "timeout": 10,
-        "rejectUnauthorized": true
-    },
-    {
-        "id": "7c1c5c0a0ef6827a",
-        "type": "modbus-client",
-        "name": "tcp",
-        "clienttype": "tcp",
-        "bufferCommands": true,
-        "stateLogEnabled": false,
-        "queueLogEnabled": false,
-        "failureLogEnabled": true,
-        "tcpHost": "192.168.127.254",
-        "tcpPort": "502",
-        "tcpType": "DEFAULT",
-        "serialPort": "/dev/ttyUSB",
-        "serialType": "RTU-BUFFERD",
-        "serialBaudrate": 9600,
-        "serialDatabits": 8,
-        "serialStopbits": 1,
-        "serialParity": "none",
-        "serialConnectionDelay": 100,
-        "serialAsciiResponseStartDelimiter": "0x3A",
-        "unit_id": 1,
-        "commandDelay": 1,
-        "clientTimeout": 1000,
-        "reconnectOnTimeout": true,
-        "reconnectTimeout": 2000,
-        "parallelUnitIdsAllowed": true,
-        "showErrors": false,
-        "showWarnings": true,
-        "showLogs": true
+        "id": "06615a33c2fb868f",
+        "type": "group",
+        "z": "ef36078daea9a17d",
+        "name": "MB a PLC",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "b979503897a49bb5",
+            "85c309c87e41f79a",
+            "524adcaddba192fb",
+            "0a0f8e1e1fc9956e",
+            "b730b3cc107bcdb6",
+            "f4df22b7e1905c1a"
+        ],
+        "x": 1674,
+        "y": 19,
+        "w": 452,
+        "h": 282
     },
     {
         "id": "e51b3bef6bd32b0c",
@@ -1074,6 +1002,7 @@
                 "cols": "12"
             }
         ],
+        "tabs": [],
         "order": 2,
         "className": "",
         "visible": true,
@@ -1125,8 +1054,8 @@
         "order": 1,
         "showTitle": true,
         "className": "",
-        "visible": "true",
-        "disabled": "false",
+        "visible": true,
+        "disabled": false,
         "groupType": "default"
     },
     {
@@ -1210,7 +1139,7 @@
     {
         "id": "e1b273a1c0785fcd",
         "type": "ui-group",
-        "name": "Group 11",
+        "name": "Variador Sinee",
         "page": "82882e5bdcee2390",
         "width": 6,
         "height": 1,
@@ -1219,7 +1148,8 @@
         "className": "",
         "visible": "true",
         "disabled": "false",
-        "groupType": "default"
+        "groupType": "default",
+        "tab": ""
     },
     {
         "id": "2c2461cbfb397617",
@@ -1250,6 +1180,21 @@
         "groupType": "default"
     },
     {
+        "id": "24cf75a2a7f35bee",
+        "type": "ui-group",
+        "name": "Cerficado",
+        "page": "f1013102f800e57c",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
         "id": "37c69294f7ae623a",
         "type": "function",
         "z": "ef36078daea9a17d",
@@ -1277,7 +1222,7 @@
         "z": "ef36078daea9a17d",
         "g": "377b7623888125bb",
         "name": "Dato_array_influxdb",
-        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2) {\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate: fix(r[0], 2),       // kg/h\n    density: fix(r[1], 4),              // kg/m3 (mayor resolución)\n    temperature: fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),     // m3/h\n    pressure: fix(r[4], 2),\n    mass_total: fix(r[5], 2),\n    volume_total: fix(r[6], 2),\n    mass_inventory: fix(r[7], 2),\n    volume_inventory: fix(r[8], 2)\n};\n\nmsg.measurement = \"micromotion_800\";\nreturn msg;\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (9 variables Float esperadas en el bloque)\nif (!Array.isArray(r) || r.length < 9) {\n    node.warn(\"Trama Modbus incompleta en Micro Motion Master\");\n    return null;\n}\n\n// 2. Conversión segura: devuelve null en lugar de 0 ante datos inválidos\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\nconst payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h\n    density:          fix(r[1], 4),   // kg/m3\n    temperature:      fix(r[2], 2),   // °C\n    volume_flow_rate: fix(r[3], 2),   // m3/h\n    pressure:         fix(r[4], 2),   // bar\n    mass_total:       fix(r[5], 2),   // kg\n    volume_total:     fix(r[6], 2),   // m3\n    mass_inventory:   fix(r[7], 2),   // kg\n    volume_inventory: fix(r[8], 2)    // m3\n};\n\n// 3. Descarte si las variables críticas de calibración llegan nulas\nif (payload.volume_total === null || payload.mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Micro Motion Master\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"micromotion_800\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -1290,8 +1235,7 @@
             [
                 "5923c5cf9d1e6e85",
                 "aafa0cb7eac3941f",
-                "93c6ba35203c8114",
-                "f8efd5ceea5c8303"
+                "93c6ba35203c8114"
             ]
         ]
     },
@@ -1447,7 +1391,7 @@
         "z": "ef36078daea9a17d",
         "g": "377b7623888125bb",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    Raw_tube_frequency: r[0],    // registro 4\n    Left_pickoff: r[1],         // ejemplo\n    Right_pickoff:  r[2],          // ejemplo\n    Drive_gain: fix(r[3])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (4 registros UInt16 esperados)\nif (!Array.isArray(r) || r.length < 4) {\n    node.warn(\"Trama de diagnóstico incompleta en Micro Motion\");\n    return null;\n}\n\n// 2. Conversión segura sin inyectar ceros ante fallos de lectura\nfunction fix(v) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(v);\n}\n\nconst payload = {\n    Raw_tube_frequency: fix(r[0]), // registro 4\n    Left_pickoff: fix(r[1]),\n    Right_pickoff: fix(r[2]),\n    Drive_gain: fix(r[3])\n};\n\n// 3. Descarte si todos los parámetros de diagnóstico llegan nulos\nif (Object.values(payload).every(val => val === null)) {\n    node.warn(\"Lectura nula en diagnóstico de Micro Motion\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"micromotion_800\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -1473,8 +1417,8 @@
         "host": "10.0.0.20",
         "timer": "10",
         "inputs": 1,
-        "x": 2450,
-        "y": 80,
+        "x": 1090,
+        "y": 60,
         "wires": [
             [
                 "c476b2d989a20fb7"
@@ -1494,8 +1438,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 2660,
-        "y": 80,
+        "x": 1300,
+        "y": 60,
         "wires": []
     },
     {
@@ -1520,8 +1464,8 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 2300,
-        "y": 80,
+        "x": 940,
+        "y": 60,
         "wires": [
             [
                 "f9360f41278f6259"
@@ -1549,119 +1493,6 @@
         "x": 1200,
         "y": 320,
         "wires": []
-    },
-    {
-        "id": "b979503897a49bb5",
-        "type": "comment",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "Escribir en PLC",
-        "info": "",
-        "x": 1960,
-        "y": 60,
-        "wires": []
-    },
-    {
-        "id": "85c309c87e41f79a",
-        "type": "modbus-write",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "Escribir SP",
-        "showStatusActivities": false,
-        "showErrors": false,
-        "showWarnings": true,
-        "unitid": "1",
-        "dataType": "HoldingRegister",
-        "adr": "10",
-        "quantity": "1",
-        "server": "574b2458e52b0dc4",
-        "emptyMsgOnFail": false,
-        "keepMsgProperties": false,
-        "delayOnStart": false,
-        "startDelayTime": "",
-        "x": 1990,
-        "y": 200,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
-        "id": "524adcaddba192fb",
-        "type": "modbus-getter",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "Leer HZ de plc",
-        "showStatusActivities": false,
-        "showErrors": false,
-        "showWarnings": true,
-        "logIOActivities": false,
-        "unitid": "1",
-        "dataType": "HoldingRegister",
-        "adr": "10",
-        "quantity": "1",
-        "server": "574b2458e52b0dc4",
-        "useIOFile": false,
-        "ioFile": "",
-        "useIOForPayload": false,
-        "emptyMsgOnFail": false,
-        "keepMsgProperties": false,
-        "delayOnStart": false,
-        "enableDeformedMessages": false,
-        "startDelayTime": "",
-        "x": 2000,
-        "y": 140,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
-        "id": "0a0f8e1e1fc9956e",
-        "type": "inject",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "",
-        "props": [
-            {
-                "p": "payload"
-            },
-            {
-                "p": "topic",
-                "vt": "str"
-            }
-        ],
-        "repeat": "",
-        "crontab": "",
-        "once": false,
-        "onceDelay": 0.1,
-        "topic": "",
-        "payload": "",
-        "payloadType": "date",
-        "x": 1780,
-        "y": 140,
-        "wires": [
-            [
-                "524adcaddba192fb"
-            ]
-        ]
-    },
-    {
-        "id": "b730b3cc107bcdb6",
-        "type": "link in",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "Desde slader",
-        "links": [
-            "956c5d5e06f1dc84"
-        ],
-        "x": 1825,
-        "y": 260,
-        "wires": [
-            [
-                "f4df22b7e1905c1a"
-            ]
-        ]
     },
     {
         "id": "5923c5cf9d1e6e85",
@@ -1734,7 +1565,8 @@
         "links": [
             "8b22da48da2e394d",
             "b0ba29bee1dfe8df",
-            "b269a3c809e0d56b"
+            "b269a3c809e0d56b",
+            "137b97938cde23bb"
         ],
         "x": 1265,
         "y": 400,
@@ -1765,9 +1597,7 @@
         "z": "ef36078daea9a17d",
         "g": "0ea913df86e0cd50",
         "name": "link in 2",
-        "links": [
-            "a5ae752986aee094"
-        ],
+        "links": [],
         "x": 1715,
         "y": 440,
         "wires": [
@@ -1900,31 +1730,6 @@
         "wires": []
     },
     {
-        "id": "f4df22b7e1905c1a",
-        "type": "modbus-write",
-        "z": "ef36078daea9a17d",
-        "g": "06615a33c2fb868f",
-        "name": "PLC-modbus-TCP",
-        "showStatusActivities": false,
-        "showErrors": false,
-        "showWarnings": true,
-        "unitid": "255",
-        "dataType": "HoldingRegister",
-        "adr": "12",
-        "quantity": "1",
-        "server": "d80d14d68180fb10",
-        "emptyMsgOnFail": false,
-        "keepMsgProperties": false,
-        "delayOnStart": false,
-        "startDelayTime": "",
-        "x": 2010,
-        "y": 260,
-        "wires": [
-            [],
-            []
-        ]
-    },
-    {
         "id": "d4f4a9ae0bcadded",
         "type": "modbus-write",
         "z": "ef36078daea9a17d",
@@ -1942,8 +1747,8 @@
         "keepMsgProperties": false,
         "delayOnStart": false,
         "startDelayTime": "",
-        "x": 1350,
-        "y": 180,
+        "x": 2110,
+        "y": 900,
         "wires": [
             [],
             []
@@ -1970,8 +1775,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1140,
-        "y": 180,
+        "x": 1900,
+        "y": 900,
         "wires": [
             [
                 "d4f4a9ae0bcadded"
@@ -2019,7 +1824,7 @@
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
         "name": "Dato_array_influxdb",
-        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2) {\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate: fix(r[0], 2),       // kg/h\n    density: fix(r[1], 4),              // kg/m3 (mayor resolución)\n    temperature: fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),     // m3/h\n    pressure: fix(r[4], 2),\n    mass_total: fix(r[5], 2),\n    volume_total: fix(r[6], 2),\n    mass_inventory: fix(r[7], 2),\n    volume_inventory: fix(r[8], 2)\n};\n\nmsg.measurement = \"EndressHauser\";\nreturn msg;\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (9 variables Float del scan list)\nif (!Array.isArray(r) || r.length < 9) {\n    node.warn(\"Trama Modbus incompleta en Endress+Hauser\");\n    return null;\n}\n\n// 2. Conversión segura sin inyectar ceros ante fallos de lectura\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\nconst payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h\n    density:          fix(r[1], 4),   // kg/m3\n    temperature:      fix(r[2], 2),   // °C\n    volume_flow_rate: fix(r[3], 2),   // m3/h\n    pressure:         fix(r[4], 2),   // bar\n    mass_total:       fix(r[5], 2),   // kg\n    volume_total:     fix(r[6], 2),   // m3\n    mass_inventory:   fix(r[7], 2),   // kg\n    volume_inventory: fix(r[8], 2)    // m3\n};\n\n// 3. Descarte si las variables críticas de calibración llegan nulas\nif (payload.volume_total === null || payload.mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Endress+Hauser\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"EndressHauser\";\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2032,7 +1837,8 @@
             [
                 "1521a32fb4529cd8",
                 "f8405bdd3be48b50",
-                "7a1873881902f329"
+                "7a1873881902f329",
+                "cf8040053a687ed1"
             ]
         ]
     },
@@ -2189,7 +1995,7 @@
         "z": "ef36078daea9a17d",
         "g": "9bb85c4925fb34a3",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"EndressHauser\";\n\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (6 registros esperados)\nif (!Array.isArray(r) || r.length < 6) {\n    node.warn(\"Trama Modbus incompleta en Endress+Hauser\");\n    return null;\n}\n\n// 2. Conversión segura sin inyectar ceros ante fallos de lectura\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\nconst payload = {\n    mass_flow_rate:   fix(r[0], 2),\n    density:          fix(r[1], 4),\n    temperature:      fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),\n    mass_total:       fix(r[4], 2),\n    volume_total:     fix(r[5], 2)\n};\n\n// 3. Descarte si las variables críticas llegan nulas\nif (payload.volume_total === null || payload.mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Endress+Hauser\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"EndressHauser\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2240,8 +2046,8 @@
         "retentionPolicyV18Flux": "",
         "org": "compass",
         "bucket": "MASTER",
-        "x": 1900,
-        "y": 740,
+        "x": 1940,
+        "y": 760,
         "wires": []
     },
     {
@@ -2353,7 +2159,8 @@
         "links": [
             "8b22da48da2e394d",
             "b0ba29bee1dfe8df",
-            "b269a3c809e0d56b"
+            "b269a3c809e0d56b",
+            "137b97938cde23bb"
         ],
         "x": 1245,
         "y": 840,
@@ -2412,8 +2219,8 @@
             "bc980ada17198ea0",
             "97edcdfc83c6d98b"
         ],
-        "x": 1705,
-        "y": 740,
+        "x": 1745,
+        "y": 760,
         "wires": [
             [
                 "94056f79e8d3139d"
@@ -2449,6 +2256,314 @@
         "wires": []
     },
     {
+        "id": "137b97938cde23bb",
+        "type": "link in",
+        "z": "ef36078daea9a17d",
+        "name": "caudal a plc",
+        "links": [
+            "aafa0cb7eac3941f",
+            "1521a32fb4529cd8"
+        ],
+        "x": 1735,
+        "y": 900,
+        "wires": [
+            [
+                "f8efd5ceea5c8303"
+            ]
+        ]
+    },
+    {
+        "id": "cf8040053a687ed1",
+        "type": "debug",
+        "z": "ef36078daea9a17d",
+        "g": "9bb85c4925fb34a3",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1500,
+        "y": 980,
+        "wires": []
+    },
+    {
+        "id": "b979503897a49bb5",
+        "type": "comment",
+        "z": "ef36078daea9a17d",
+        "g": "06615a33c2fb868f",
+        "name": "Escribir en PLC",
+        "info": "",
+        "x": 1960,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "85c309c87e41f79a",
+        "type": "modbus-write",
+        "z": "ef36078daea9a17d",
+        "d": true,
+        "g": "06615a33c2fb868f",
+        "name": "Escribir SP",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "1",
+        "dataType": "HoldingRegister",
+        "adr": "10",
+        "quantity": "1",
+        "server": "574b2458e52b0dc4",
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "startDelayTime": "",
+        "x": 1990,
+        "y": 200,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "524adcaddba192fb",
+        "type": "modbus-getter",
+        "z": "ef36078daea9a17d",
+        "d": true,
+        "g": "06615a33c2fb868f",
+        "name": "Leer HZ de plc",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "logIOActivities": false,
+        "unitid": "1",
+        "dataType": "HoldingRegister",
+        "adr": "10",
+        "quantity": "1",
+        "server": "574b2458e52b0dc4",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "x": 2000,
+        "y": 140,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "0a0f8e1e1fc9956e",
+        "type": "inject",
+        "z": "ef36078daea9a17d",
+        "d": true,
+        "g": "06615a33c2fb868f",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 1780,
+        "y": 140,
+        "wires": [
+            [
+                "524adcaddba192fb"
+            ]
+        ]
+    },
+    {
+        "id": "b730b3cc107bcdb6",
+        "type": "link in",
+        "z": "ef36078daea9a17d",
+        "g": "06615a33c2fb868f",
+        "name": "Desde slader",
+        "links": [
+            "956c5d5e06f1dc84"
+        ],
+        "x": 1825,
+        "y": 260,
+        "wires": [
+            [
+                "f4df22b7e1905c1a"
+            ]
+        ]
+    },
+    {
+        "id": "f4df22b7e1905c1a",
+        "type": "modbus-write",
+        "z": "ef36078daea9a17d",
+        "g": "06615a33c2fb868f",
+        "name": "PLC-modbus-TCP",
+        "showStatusActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "255",
+        "dataType": "HoldingRegister",
+        "adr": "12",
+        "quantity": "1",
+        "server": "d80d14d68180fb10",
+        "emptyMsgOnFail": false,
+        "keepMsgProperties": false,
+        "delayOnStart": false,
+        "startDelayTime": "",
+        "x": 2010,
+        "y": 260,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "751a205685573149",
+        "type": "modbus-write",
+        "z": "ef36078daea9a17d",
+        "name": "PLC-modbus-TCP",
+        "showStatusActivities": true,
+        "showErrors": true,
+        "showWarnings": true,
+        "unitid": "255",
+        "dataType": "HoldingRegister",
+        "adr": "25",
+        "quantity": "1",
+        "server": "d80d14d68180fb10",
+        "emptyMsgOnFail": true,
+        "keepMsgProperties": true,
+        "delayOnStart": false,
+        "startDelayTime": "",
+        "x": 2130,
+        "y": 980,
+        "wires": [
+            [],
+            []
+        ],
+        "info": "escribe en el plc un 1 para resetear el vdf\r\n"
+    },
+    {
+        "id": "d2844e0e1486e104",
+        "type": "ui-button",
+        "z": "ef36078daea9a17d",
+        "group": "e1b273a1c0785fcd",
+        "name": "RESET HZ VDF",
+        "label": "RESET HZ VDF",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "1",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 1900,
+        "y": 980,
+        "wires": [
+            [
+                "751a205685573149"
+            ]
+        ],
+        "info": "Boton de reset de variador para que no arrnque desde 50hz\r\n"
+    },
+    {
+        "id": "0919a8b232f2d68f",
+        "type": "ui-slider",
+        "z": "ef36078daea9a17d",
+        "group": "e1b273a1c0785fcd",
+        "name": "HZ",
+        "label": "HZ VDF",
+        "tooltip": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "false",
+        "showTicks": "always",
+        "min": 0,
+        "max": "5000",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": true,
+        "x": 2130,
+        "y": 1040,
+        "wires": [
+            []
+        ],
+        "info": "barra muestra pero no setea los hz"
+    },
+    {
+        "id": "228a6602d8c6a3a1",
+        "type": "modbus-read",
+        "z": "ef36078daea9a17d",
+        "name": "lectura de hz",
+        "topic": "plc",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "255",
+        "dataType": "InputRegister",
+        "adr": "11",
+        "quantity": "1",
+        "rate": "3",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "d80d14d68180fb10",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 1910,
+        "y": 1040,
+        "wires": [
+            [
+                "0919a8b232f2d68f"
+            ],
+            []
+        ],
+        "info": "Lee los hz desde el plc del variador"
+    },
+    {
         "id": "8323d9df1a33361f",
         "type": "function",
         "z": "1cb4dead23c098a8",
@@ -2464,7 +2579,9 @@
         "x": 1470,
         "y": 520,
         "wires": [
-            []
+            [
+                "b4a22130849dc2fd"
+            ]
         ]
     },
     {
@@ -2473,7 +2590,7 @@
         "z": "1cb4dead23c098a8",
         "g": "78cb70a02104202a",
         "name": "Dato_array_influxdb",
-        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    d_mass_flow_rate: fix(r[0], 2),       // kg/h\n    d_density: fix(r[1], 4),              // kg/m3 (mayor resolución)\n    d_temperature: fix(r[2], 2),\n    d_volume_flow_rate: fix(r[3], 2),     // m3/h\n    d_pressure: fix(r[4], 2),\n    d_mass_total: fix(r[5], 2), \n    d_volume_total: fix(r[6], 2),\n    d_mass_inventory: fix(r[7], 2),\n    d_volume_inventory: fix(r[8], 2)\n};\n\nmsg.measurement = \"d_micromotion_800\";\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (9 variables Float esperadas en el bloque)\nif (!Array.isArray(r) || r.length < 9) {\n    node.warn(\"Trama Modbus incompleta en Micro Motion DUT\");\n    return null;\n}\n\n// 2. Conversión segura: devuelve null en lugar de 0 ante datos inválidos\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\nconst payload = {\n    d_mass_flow_rate:   fix(r[0], 2),   // kg/h\n    d_density:          fix(r[1], 4),   // kg/m3\n    d_temperature:      fix(r[2], 2),   // °C\n    d_volume_flow_rate: fix(r[3], 2),   // m3/h\n    d_pressure:         fix(r[4], 2),   // bar\n    d_mass_total:       fix(r[5], 2),   // kg\n    d_volume_total:     fix(r[6], 2),   // m3\n    d_mass_inventory:   fix(r[7], 2),   // kg\n    d_volume_inventory: fix(r[8], 2)    // m3\n};\n\n// 3. Descarte si las variables críticas de calibración llegan nulas\nif (payload.d_volume_total === null || payload.d_mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Micro Motion DUT\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"d_micromotion_800\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2485,7 +2602,9 @@
         "wires": [
             [
                 "1efa79ebd2c0f405",
-                "8a078a7eaff0c364"
+                "8a078a7eaff0c364",
+                "98bff3f9f479d06e",
+                "5c6fb3e83c07b200"
             ]
         ]
     },
@@ -2610,7 +2729,7 @@
         "z": "1cb4dead23c098a8",
         "g": "78cb70a02104202a",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de longitud (6 registros esperados)\nif (!Array.isArray(r) || r.length < 6) {\n    node.warn(\"Trama Modbus incompleta en Micro Motion\");\n    return null;\n}\n\n// 2. Conversión segura sin inyectar ceros ante fallos de lectura\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\nconst payload = {\n    mass_flow_rate:   fix(r[0], 2),\n    density:          fix(r[1], 4),\n    temperature:      fix(r[2], 2),\n    volume_flow_rate: fix(r[3], 2),\n    mass_total:       fix(r[4], 2),\n    volume_total:     fix(r[5], 2)\n};\n\n// 3. Descarte si las variables críticas llegan nulas\nif (payload.volume_total === null || payload.mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Micro Motion\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"micromotion_800\";\nreturn msg;\n\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2796,9 +2915,7 @@
         "x": 1635,
         "y": 460,
         "wires": [
-            [
-                "b4a22130849dc2fd"
-            ]
+            []
         ]
     },
     {
@@ -2860,7 +2977,7 @@
         "z": "1cb4dead23c098a8",
         "g": "7c6eeeeaec9fa7e6",
         "name": "Dato_array_influxdb",
-        "func": "let r = msg.payload;\n\nfunction fix(v, decimals = 2){\n    if (isNaN(v) || v === null || v === undefined) return 0;\n    return Number(Number(v).toFixed(decimals));\n}\n\nmsg.payload = {\n    mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    pressure:         fix(r[18], 2),  // bar   (PDU 36)\n    mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    volume_total:     fix(r[5], 2)    // m3    (PDU 10 - Totalizer 2)\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de trama (PDU 0 a 10 = 6 variables Float)\nif (!Array.isArray(r) || r.length < 6) {\n    node.warn(\"Trama Modbus incompleta en Yokogawa DUT\");\n    return null;\n}\n\n// 2. Conversión sin enmascarar errores con ceros\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\n// 3. Estructura estandarizada equivalente a d_micromotion_800\nmsg.payload = {\n    d_mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    d_density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    d_temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    d_volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    d_pressure:         null,           // No leído en bloque PDU 0-10\n    d_mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    d_volume_total:     fix(r[5], 2),   // m3    (PDU 10 - Totalizer 2)\n    d_mass_inventory:   null,\n    d_volume_inventory: null\n};\n\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2871,7 +2988,8 @@
         "y": 780,
         "wires": [
             [
-                "ed8e85ece7294986"
+                "ed8e85ece7294986",
+                "2ac0aba71794d20c"
             ]
         ]
     },
@@ -3179,7 +3297,6 @@
         "id": "69268a6cefcde474",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "7c6eeeeaec9fa7e6",
         "name": "Instantaneo de master",
         "mode": "link",
@@ -3195,7 +3312,6 @@
         "id": "ed8e85ece7294986",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "7c6eeeeaec9fa7e6",
         "name": "a influxdb 01",
         "mode": "link",
@@ -3236,7 +3352,7 @@
         "d": true,
         "g": "7c6eeeeaec9fa7e6",
         "name": "Dato_array_influxdb",
-        "func": "// msg.payload viene del modbus-read y es un array de UInt16\nlet r = msg.payload;\nfunction fix(v){\n    return (isNaN(v)) || v === null ||  v === undefined ? 0 : v ;\n}\n// Crear un objeto con nombres de variables\nmsg.payload = {\n    mass_Flow_Rate: r[0],        // registro 2\n    density: r[1],    // registro 4\n    temperature: r[2],         // ejemplo\n    volume_flow_rate:  r[3],          // ejemplo\n    mass_total: fix(r[4]),         // ejemplo\n    volume_total: fix(r[5])         // ejemplo\n};\n\n// Nombre de la medición en InfluxDB\nmsg.measurement = \"micromotion_800\";\n\nreturn msg;\n\n",
+        "func": "let r = msg.payload;\n\n// 1. Validación estricta de trama (PDU 0 a 10 = 6 variables Float)\nif (!Array.isArray(r) || r.length < 6) {\n    node.warn(\"Trama Modbus incompleta en Yokogawa DUT\");\n    return null;\n}\n\n// 2. Conversión sin enmascarar errores con ceros\nfunction fix(v, decimals = 2) {\n    if (v === null || v === undefined || Number.isNaN(Number(v))) return null;\n    return Number(Number(v).toFixed(decimals));\n}\n\n// 3. Mapeo exacto según mapa PDU del Yokogawa Rotamass\nconst payload = {\n    d_mass_flow_rate:   fix(r[0], 2),   // kg/h  (PDU 0)\n    d_density:          fix(r[2], 4),   // kg/m3 (PDU 4)\n    d_temperature:      fix(r[3], 2),   // °C    (PDU 6)\n    d_volume_flow_rate: fix(r[1], 2),   // m3/h  (PDU 2)\n    d_pressure:         null,           // No leído en bloque PDU 0-10\n    d_mass_total:       fix(r[4], 2),   // kg    (PDU 8 - Totalizer 1)\n    d_volume_total:     fix(r[5], 2),   // m3    (PDU 10 - Totalizer 2)\n    d_mass_inventory:   null,\n    d_volume_inventory: null\n};\n\n// 4. Descarte si las variables críticas llegan nulas\nif (payload.d_volume_total === null || payload.d_mass_flow_rate === null) {\n    node.warn(\"Lectura crítica nula en Yokogawa DUT\");\n    return null;\n}\n\nmsg.payload = payload;\nmsg.measurement = \"d_Yokogawa_rotomass\";\nreturn msg;\n\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -3344,8 +3460,9 @@
         "id": "3898588c6be74e09",
         "type": "switch",
         "z": "1cb4dead23c098a8",
+        "d": true,
         "g": "3fbc14fc6c978a68",
-        "name": "Micromotion seleccionado",
+        "name": "Krohne seleccionado",
         "property": "datos_equipo_preparado.dut_marca",
         "propertyType": "global",
         "rules": [
@@ -3358,7 +3475,7 @@
         "checkall": "true",
         "repair": false,
         "outputs": 1,
-        "x": 750,
+        "x": 740,
         "y": 1020,
         "wires": [
             [
@@ -3374,15 +3491,15 @@
         "z": "1cb4dead23c098a8",
         "d": true,
         "g": "de25905ee3fbeab4",
-        "name": "Krohne_Req",
+        "name": "EH_Req",
         "showStatusActivities": false,
         "showErrors": false,
         "showWarnings": true,
         "logIOActivities": false,
         "unitid": "1",
         "dataType": "InputRegister",
-        "adr": "30002",
-        "quantity": "8",
+        "adr": "5050",
+        "quantity": "18",
         "server": "c911e08c0413ede2",
         "useIOFile": false,
         "ioFile": "",
@@ -3392,7 +3509,7 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 1050,
+        "x": 1040,
         "y": 1180,
         "wires": [
             [
@@ -3407,7 +3524,7 @@
         "z": "1cb4dead23c098a8",
         "d": true,
         "g": "de25905ee3fbeab4",
-        "name": "Krohne_Req",
+        "name": "EH_Req",
         "showStatusActivities": false,
         "showErrors": false,
         "showWarnings": true,
@@ -3425,7 +3542,7 @@
         "delayOnStart": false,
         "enableDeformedMessages": false,
         "startDelayTime": "",
-        "x": 1050,
+        "x": 1040,
         "y": 1260,
         "wires": [
             [
@@ -3527,6 +3644,7 @@
         "id": "2d491adc2ca1e988",
         "type": "switch",
         "z": "1cb4dead23c098a8",
+        "d": true,
         "g": "de25905ee3fbeab4",
         "name": "EH seleccionado",
         "property": "datos_equipo_preparado.dut_marca",
@@ -3584,7 +3702,6 @@
         "id": "ca10bb41b05b69f6",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "3fbc14fc6c978a68",
         "name": "Influxdb02",
         "mode": "link",
@@ -3599,7 +3716,6 @@
         "id": "4f1512dc9bce1168",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "3fbc14fc6c978a68",
         "name": "Instantaneo de master",
         "mode": "link",
@@ -3615,7 +3731,6 @@
         "id": "727cc7c7f67c3604",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "3fbc14fc6c978a68",
         "name": "a influxdb 01",
         "mode": "link",
@@ -3660,7 +3775,6 @@
         "id": "d53ab5219f0f52b9",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "de25905ee3fbeab4",
         "name": "Influxdb02",
         "mode": "link",
@@ -3675,7 +3789,6 @@
         "id": "9aeb3a620f2f7d7c",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "de25905ee3fbeab4",
         "name": "Instantaneo de master",
         "mode": "link",
@@ -3691,7 +3804,6 @@
         "id": "d69c097aba64253c",
         "type": "link out",
         "z": "1cb4dead23c098a8",
-        "d": true,
         "g": "de25905ee3fbeab4",
         "name": "a influxdb 01",
         "mode": "link",
@@ -3701,6 +3813,41 @@
         ],
         "x": 2125,
         "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "98bff3f9f479d06e",
+        "type": "debug",
+        "z": "1cb4dead23c098a8",
+        "g": "78cb70a02104202a",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2040,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "5c6fb3e83c07b200",
+        "type": "influxdb out",
+        "z": "1cb4dead23c098a8",
+        "influxdb": "7ab959fb652146c1",
+        "name": "Influxdb _ MASTER bucket",
+        "measurement": "MEDICION_completa",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "compass",
+        "bucket": "MASTER",
+        "x": 2540,
+        "y": 400,
         "wires": []
     },
     {
@@ -3939,7 +4086,7 @@
         "z": "688821c93960d537",
         "g": "a26d221f895f83c0",
         "name": "function 1",
-        "func": "const p = msg.payload;\n\n// Solo guardamos los datos del equipo configurado (sin arrancar aún)\nconst datosEquipo = {\n    patron: p.patron_select,\n    dut_tag: p.dut_tag,\n    dut_sn: p.dut_sn,\n    dut_model: p.dut_model,\n    dut_diam: p.dut_dn,\n    dut_unit: p.dut_unit,\n    dut_qmax: parseFloat(p.q_max) || 0,\n    dut_tol: parseFloat(p.tolerance_pct) || 0,\n    dut_com: parseFloat(p.dut_com) || 0,\n    dut_marca: p.dut_marca || \"\"\n};\n\n// Guardar en el flujo como \"datos listos\"\nglobal.set('datos_equipo_preparado', datosEquipo);\nglobal.set('test_running', false); // Asegura que no arranque solo\n\n// Opcional: mostrar estos datos en la tabla para que el operario los revise\nmsg.payload = datosEquipo;\nreturn msg;",
+        "func": "// 1. Enclavamiento: si hay un ensayo activo, bloquear cambios y no tocar test_running\nif (global.get('test_running') === true) {\n    node.warn(\"Ensayo activo: no se permite modificar la configuración del DUT\");\n    return null;\n}\n\nconst p = msg.payload;\n\n// 2. Guardar únicamente los metadatos del equipo preparado\nconst datosEquipo = {\n    patron:    p.patron_select,\n    dut_tag:   p.dut_tag,\n    dut_sn:    p.dut_sn,\n    dut_model: p.dut_model,\n    dut_diam:  p.dut_dn,\n    dut_unit:  p.dut_unit,\n    dut_qmax:  parseFloat(p.q_max) || 0,\n    dut_tol:   parseFloat(p.tolerance_pct) || 0,\n    dut_com:   parseFloat(p.dut_com) || 0,\n    dut_marca: p.dut_marca || \"\"\n};\n\nglobal.set('datos_equipo_preparado', datosEquipo);\n\nmsg.payload = datosEquipo;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -4270,7 +4417,7 @@
         "name": "setpoint",
         "label": "setpoint m3/h",
         "tooltip": "",
-        "order": 1,
+        "order": 3,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -4279,7 +4426,7 @@
         "topicType": "msg",
         "thumbLabel": "false",
         "showTicks": "true",
-        "min": 0,
+        "min": "-1",
         "max": "40",
         "step": 1,
         "className": "",
@@ -4828,7 +4975,7 @@
         "z": "688821c93960d537",
         "g": "856376361a680789",
         "name": "influxdb solicitud",
-        "func": "const datosEquipo = global.get(\"datos_equipo_preparado\") || {};\nconst testId = msg.test_id || global.get(\"current_test_id\") || datosEquipo.test_id;\n\nif (!testId) {\n    node.warn(\"No hay current_test_id activo para generar el certificado.\");\n    return null;\n}\n\nmsg.query = `\nbase = from(bucket: \"MMBucket\")\n  |> range(start: -7d)\n  |> filter(fn: (r) => r.test_id == \"${testId}\")\n\ncorridas = base\n  |> filter(fn: (r) => exists r.corrida and r.corrida != \"0\")\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\" or r._measurement == \"d_micromotion_800\")\n  |> filter(fn: (r) => r._field == \"volume_total\" or r._field == \"d_volume_total\")\n  |> group(columns: [\"corrida\", \"_field\"])\n  |> spread()\n  |> yield(name: \"corridas\")\n\ncondiciones = base\n  |> filter(fn: (r) => r._measurement == \"micromotion_800\")\n  |> filter(fn: (r) => r._field == \"temperature\" or r._field == \"density\")\n  |> group(columns: [\"_field\"])\n  |> mean()\n  |> yield(name: \"condiciones\")\n`;\nreturn msg;",
+        "func": "const datosEquipo = global.get(\"datos_equipo_preparado\") || {};\nconst testId = msg.test_id || global.get(\"current_test_id\") || datosEquipo.test_id;\n\nif (!testId) {\n    node.warn(\"No hay current_test_id activo para generar el certificado.\");\n    return null;\n}\n\n// 1. Mapeo dinámico del Patrón (Master)\nconst patronVal = String(datosEquipo.patron || \"\").toLowerCase();\nlet masterMeas = \"micromotion_800\";\nif (patronVal === \"2\" || patronVal.includes(\"eh\") || patronVal.includes(\"endress\")) {\n    masterMeas = \"EndressHauser\";\n} else if (patronVal.includes(\"yokogawa\")) {\n    masterMeas = \"Yokogawa_rotomass\";\n}\n\n// 2. Mapeo dinámico del DUT según dut_marca\nconst dutVal = String(datosEquipo.dut_marca || \"\").toLowerCase();\nlet dutMeas = \"d_micromotion_800\";\nif (dutVal.includes(\"yokogawa\")) {\n    dutMeas = \"d_Yokogawa_rotomass\";\n} else if (dutVal.includes(\"eh\") || dutVal.includes(\"endress\")) {\n    dutMeas = \"d_EndressHauser\";\n} else if (dutVal.includes(\"krohne\")) {\n    dutMeas = \"d_Krohne\";\n}\n\nmsg.query = `\nbase = from(bucket: \"MMBucket\")\n  |> range(start: -7d)\n  |> filter(fn: (r) => r.test_id == \"${testId}\")\n\ncorridas = base\n  |> filter(fn: (r) => exists r.corrida and r.corrida != \"0\")\n  |> filter(fn: (r) => r._measurement == \"${masterMeas}\" or r._measurement == \"${dutMeas}\")\n  |> filter(fn: (r) => r._field == \"volume_total\" or r._field == \"d_volume_total\")\n  |> group(columns: [\"corrida\", \"_field\"])\n  |> spread()\n  |> yield(name: \"corridas\")\n\ncondiciones = base\n  |> filter(fn: (r) => r._measurement == \"${masterMeas}\")\n  |> filter(fn: (r) => r._field == \"temperature\" or r._field == \"density\")\n  |> group(columns: [\"_field\"])\n  |> mean()\n  |> yield(name: \"condiciones\")\n`;\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -4849,7 +4996,7 @@
         "z": "688821c93960d537",
         "g": "856376361a680789",
         "name": "armar_payload_certificado",
-        "func": "const rows = Array.isArray(msg.payload) ? msg.payload : [];\nconst datosEquipo = global.get(\"datos_equipo_preparado\") || {};\n\nconst corridasMap = {};\nlet tempFluido = null;\nlet densidadMedia = null;\n\n// 1. Separar resultados según el nombre de tabla (result) generado por yield()\nrows.forEach(r => {\n    if (r.result === \"condiciones\") {\n        if (r._field === \"temperature\" && r._value !== null) {\n            tempFluido = Number(r._value).toFixed(2);\n        }\n        if (r._field === \"density\" && r._value !== null) {\n            densidadMedia = Number(r._value).toFixed(4);\n        }\n    } else if (r.corrida) {\n        const key = String(r.corrida);\n        if (!corridasMap[key]) corridasMap[key] = {};\n        corridasMap[key][r._field] = r._value;\n    }\n});\n\n// 2. Construir array de corridas ordenado numéricamente (1, 2, 3)\nconst filas = Object.keys(corridasMap)\n    .sort((a, b) => Number(a) - Number(b))\n    .map(key => {\n        const item = corridasMap[key];\n        const vPatron = Number(item.volume_total || 0);\n        const vDut = Number(item.d_volume_total || 0);\n        const errAbs = vDut - vPatron;\n        const errRel = vPatron !== 0 ? (errAbs / vPatron) * 100 : 0;\n\n        return {\n            corrida: Number(key),\n            net_master: vPatron.toFixed(3),\n            net_dut: vDut.toFixed(3),\n            err_abs: errAbs.toFixed(3),\n            err_rel: errRel.toFixed(2)\n        };\n    });\n\n// 3. Fecha formateada para el encabezado\nconst fechaHora = new Date().toLocaleString('es-AR', {\n    day: '2-digit', month: '2-digit', year: 'numeric',\n    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false\n});\n\n// 4. Fusionar datos del DUT, condiciones medias y corridas en msg.payload\nmsg.payload = {\n    ...datosEquipo,\n    test_id: global.get(\"current_test_id\") || datosEquipo.test_id || \"\",\n    fecha_hora: fechaHora,\n    temp_fluido: tempFluido,\n    densidad: densidadMedia,\n    corridas: filas\n};\n\nreturn msg;",
+        "func": "const rows = Array.isArray(msg.payload) ? msg.payload : [];\nconst datosEquipo = global.get(\"datos_equipo_preparado\") || {};\n\n\n// 1. Verificar que la consulta de InfluxDB no esté vacía\nif (rows.length === 0) {\n    node.error(\"Certificado abortado: InfluxDB no devolvió registros.\");\n    return null;\n}\n\n\nconst corridasMap = {};\nlet tempFluido = null;\nlet densidadMedia = null;\n\n\n// 2. Separar resultados según el nombre de tabla (result) generado por yield()\nrows.forEach(r => {\n    if (r.result === \"condiciones\") {\n        if (r._field === \"temperature\" && r._value !== null && r._value !== undefined) {\n            tempFluido = Number(r._value).toFixed(2);\n        }\n        if (r._field === \"density\" && r._value !== null && r._value !== undefined) {\n            densidadMedia = Number(r._value).toFixed(4);\n        }\n    } else if (r.corrida) {\n        const key = String(r.corrida);\n        if (!corridasMap[key]) corridasMap[key] = {};\n        corridasMap[key][r._field] = r._value;\n    }\n});\n\n\nconst keysCorridas = Object.keys(corridasMap).sort((a, b) => Number(a) - Number(b));\n\n\n// 3. Verificar que existan corridas registradas\nif (keysCorridas.length === 0) {\n    node.error(\"Certificado abortado: no se encontraron corridas en la consulta.\");\n    return null;\n}\n\n\n// 4. Validar presencia de ambos totalizadores antes de calcular errores\nconst filas = [];\nfor (const key of keysCorridas) {\n    const item = corridasMap[key];\n    const rawMaster = item.volume_total;\n    const rawDut = item.d_volume_total;\n\n\n    if (\n        rawMaster === null || rawMaster === undefined || Number.isNaN(Number(rawMaster)) ||\n        rawDut === null || rawDut === undefined || Number.isNaN(Number(rawDut))\n    ) {\n        node.error(`Certificado abortado: datos incompletos en la corrida ${key} (falta volume_total o d_volume_total).`);\n        return null;\n    }\n\n\n    const vPatron = Number(rawMaster);\n    const vDut = Number(rawDut);\n    const errAbs = vDut - vPatron;\n    const errRel = vPatron !== 0 ? (errAbs / vPatron) * 100 : 0;\n\n\n    filas.push({\n        corrida: Number(key),\n        net_master: vPatron.toFixed(3),\n        net_dut: vDut.toFixed(3),\n        err_abs: errAbs.toFixed(3),\n        err_rel: errRel.toFixed(2)\n    });\n}\n\n\n// 5. Fecha formateada para el encabezado\nconst fechaHora = new Date().toLocaleString('es-AR', {\n    day: '2-digit', month: '2-digit', year: 'numeric',\n    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false\n});\n\n\n// 6. Fusionar datos del DUT, condiciones medias y corridas en msg.payload\nmsg.payload = {\n    ...datosEquipo,\n    test_id: global.get(\"current_test_id\") || datosEquipo.test_id || \"\",\n    fecha_hora: fechaHora,\n    temp_fluido: tempFluido,\n    densidad: densidadMedia,\n    corridas: filas\n};\n\n\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -4907,7 +5054,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<div\n    style=\"background-color: #005a9e; color: white; padding: 6px 12px; font-weight: bold; font-size: 13px; border-radius: 2px 2px 0 0;\">\n    3. Mediciones y Resultados del Batch\n</div>\n\n<table\n    style=\"width: 100%; border-collapse: collapse; text-align: center; font-family: Arial, sans-serif; font-size: 13px; border: 1px solid #ccc;\">\n    <thead>\n        <tr style=\"background-color: #e8e8e8; border-bottom: 2px solid #bbb; height: 36px;\">\n            <th style=\"border-right: 1px solid #ccc; width: 15%;\">Corrida</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Patrón [m3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Indicación DUT [m3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Error Abs. [m3]</th>\n            <th style=\"width: 19%;\">Error Relativo [%]</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr v-for=\"row in msg.payload.corridas\" :key=\"row.corrida\" style=\"border-bottom: 1px solid #ddd; height: 32px;\">\n            <td style=\"border-right: 1px solid #eee; font-weight: bold;\">{{ row.corrida }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_master }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_dut }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.err_abs }}</td>\n            <td style=\"font-weight: bold;\">{{ row.err_rel }}</td>\n        </tr>\n    </tbody>\n</table>",
+        "format": "<div\n    style=\"background-color: #005a9e; color: white; padding: 6px 12px; font-weight: bold; font-size: 13px; border-radius: 2px 2px 0 0;\">\n    3. Mediciones y Resultados del Batch\n</div>\n\n<table\n    style=\"width: 100%; border-collapse: collapse; text-align: center; font-family: Arial, sans-serif; font-size: 13px; border: 1px solid #ccc;\">\n    <thead>\n        <tr style=\"background-color: #e8e8e8; border-bottom: 2px solid #bbb; height: 36px;\">\n            <th style=\"border-right: 1px solid #ccc; width: 15%;\">Corrida</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Patrón [dm3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Indicación DUT [dm3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Error Abs. [dm3]</th>\n            <th style=\"width: 19%;\">Error Relativo [%]</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr v-for=\"row in msg.payload.corridas\" :key=\"row.corrida\" style=\"border-bottom: 1px solid #ddd; height: 32px;\">\n            <td style=\"border-right: 1px solid #eee; font-weight: bold;\">{{ row.corrida }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_master }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_dut }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.err_abs }}</td>\n            <td style=\"font-weight: bold;\">{{ row.err_rel }}</td>\n        </tr>\n    </tbody>\n</table>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
@@ -4945,9 +5092,7 @@
         "x": 870,
         "y": 1660,
         "wires": [
-            [
-                "1bcb75df62788479"
-            ],
+            [],
             [
                 "13e14df4ca829a0b"
             ]
@@ -4989,7 +5134,7 @@
         "links": [
             "d9b6fc048665472e"
         ],
-        "x": 1145,
+        "x": 1245,
         "y": 1720,
         "wires": []
     },
@@ -5165,6 +5310,144 @@
         "y": 120,
         "wires": [
             []
+        ]
+    },
+    {
+        "id": "7b590551942935e7",
+        "type": "change",
+        "z": "688821c93960d537",
+        "g": "856376361a680789",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "[]",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 520,
+        "wires": [
+            [
+                "615b2e9e5f72e805"
+            ]
+        ]
+    },
+    {
+        "id": "ad8087144b613ade",
+        "type": "inject",
+        "z": "688821c93960d537",
+        "g": "856376361a680789",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 400,
+        "y": 520,
+        "wires": [
+            [
+                "7b590551942935e7"
+            ]
+        ]
+    },
+    {
+        "id": "cdc86a43c143130b",
+        "type": "ui-button",
+        "z": "688821c93960d537",
+        "g": "856376361a680789",
+        "group": "24cf75a2a7f35bee",
+        "name": "reset certificado",
+        "label": "Reset certificado",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 380,
+        "y": 600,
+        "wires": [
+            [
+                "7b590551942935e7"
+            ]
+        ]
+    },
+    {
+        "id": "df9e7ae2565363ea",
+        "type": "ui-button",
+        "z": "688821c93960d537",
+        "g": "856376361a680789",
+        "group": "24cf75a2a7f35bee",
+        "name": "forzar armado de certificado",
+        "label": "Forzar armado de certificado",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 180,
+        "y": 400,
+        "wires": [
+            [
+                "0c50278b99dfaaaa"
+            ]
         ]
     },
     {
@@ -5720,8 +6003,7 @@
         "y": 640,
         "wires": [
             [
-                "1a1b1dba73311275",
-                "e7ef42e4b5ca4b5b"
+                "1a1b1dba73311275"
             ]
         ]
     },
@@ -5737,7 +6019,9 @@
         "x": 315,
         "y": 700,
         "wires": [
-            []
+            [
+                "e7ef42e4b5ca4b5b"
+            ]
         ]
     },
     {
@@ -5771,8 +6055,7 @@
         "y": 640,
         "wires": [
             [
-                "bbe1d6aeea74b0ad",
-                "582cc9e8e659dff6"
+                "bbe1d6aeea74b0ad"
             ]
         ]
     },
@@ -5787,12 +6070,12 @@
                 "t": "set",
                 "p": "payload",
                 "pt": "msg",
-                "to": "payload[0].volume_total",
+                "to": "payload[0].d_volume_total",
                 "tot": "msg"
             },
             {
                 "t": "set",
-                "p": "volume_total",
+                "p": "d_volume_total",
                 "pt": "flow",
                 "to": "payload",
                 "tot": "msg"
@@ -5807,8 +6090,7 @@
         "y": 700,
         "wires": [
             [
-                "bbe1d6aeea74b0ad",
-                "50cc8921db5a24c3"
+                "bbe1d6aeea74b0ad"
             ]
         ]
     },
@@ -5818,7 +6100,7 @@
         "z": "afa7a4fe4e63ed28",
         "g": "0fb1a36c98a709b9",
         "name": "Calculo delta",
-        "func": "const isRunning = Boolean(global.get(\"test_running\"));\nconst wasRunning = Boolean(flow.get(\"prev_running\"));\nflow.set(\"prev_running\", isRunning);\n\n// 1. Estado detenido: purgar contexto de tara y temporización\nif (!isRunning) {\n    flow.set(\"base_master\", undefined);\n    flow.set(\"base_dut\", undefined);\n    flow.set(\"start_time\", undefined);\n    node.status({ fill: \"grey\", shape: \"ring\", text: \"Standby\" });\n    return null;\n}\n\n// 2. Registro de marca de tiempo en flanco ascendente\nlet startTime = flow.get(\"start_time\");\nif (!wasRunning || startTime === undefined) {\n    startTime = Date.now();\n    flow.set(\"start_time\", startTime);\n    flow.set(\"base_master\", undefined);\n    flow.set(\"base_dut\", undefined);\n}\n\n// 3. Adquisición de variables desde contexto\nconst vMaster = Number(flow.get(\"volume_total\"));\nconst vDut = Number(flow.get(\"volume_total\"));\n\nif (isNaN(vMaster) || isNaN(vDut)) {\n    node.status({ fill: \"yellow\", shape: \"ring\", text: \"Esperando lecturas...\" });\n    return null;\n}\n\nconst elapsedTime = Date.now() - startTime;\nconst SETTLING_TIME_MS = 2000;\n\n// 4. Ventana de estabilización (2 segundos): refresco dinámico de tara\nif (elapsedTime < SETTLING_TIME_MS) {\n    flow.set(\"base_master\", vMaster);\n    flow.set(\"base_dut\", vDut);\n    node.status({ \n        fill: \"blue\", \n        shape: \"dot\", \n        text: `Estabilizando tara: ${((SETTLING_TIME_MS - elapsedTime) / 1000).toFixed(1)}s` \n    });\n    return null;\n}\n\n// 5. Congelamiento y verificación de bases\nlet baseM = flow.get(\"base_master\");\nlet baseD = flow.get(\"base_dut\");\n\nif (baseM === undefined || baseD === undefined) {\n    flow.set(\"base_master\", vMaster);\n    flow.set(\"base_dut\", vDut);\n    baseM = vMaster;\n    baseD = vDut;\n}\n\n// 6. Cálculo de netos y desvío\nconst netoMaster = vMaster - baseM;\nconst netoDut = vDut - baseD;\nconst deltaMasterDut = netoDut - netoMaster;\nconst errorPct = netoMaster !== 0 ? (deltaMasterDut / netoMaster) * 100 : 0;\n\nnode.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: `Δ: ${deltaMasterDut.toFixed(2)} | Err: ${errorPct.toFixed(2)}%`\n});\n\nreturn [\n    [\n        { topic: \"Neto Master\", payload: Number(netoMaster.toFixed(4)) },\n        { topic: \"Neto DUT\", payload: Number(netoDut.toFixed(4)) }\n    ],\n    { topic: \"Delta (DUT - Master)\", payload: Number(deltaMasterDut.toFixed(4)) }\n];",
+        "func": "const isRunning = Boolean(global.get(\"test_running\"));\nconst wasRunning = Boolean(flow.get(\"prev_running\"));\nflow.set(\"prev_running\", isRunning);\n\n// 1. Estado detenido: purgar contexto de tara, temporización y sincronización\nif (!isRunning) {\n    flow.set(\"base_master\", undefined);\n    flow.set(\"base_dut\", undefined);\n    flow.set(\"start_time\", undefined);\n    flow.set(\"last_master\", undefined);\n    flow.set(\"last_dut\", undefined);\n    node.status({ fill: \"grey\", shape: \"ring\", text: \"Standby\" });\n    return null;\n}\n\n// 2. Registro de marca de tiempo en flanco ascendente\nlet startTime = flow.get(\"start_time\");\nif (!wasRunning || startTime === undefined) {\n    startTime = Date.now();\n    flow.set(\"start_time\", startTime);\n    flow.set(\"base_master\", undefined);\n    flow.set(\"base_dut\", undefined);\n    flow.set(\"last_master\", undefined);\n    flow.set(\"last_dut\", undefined);\n}\n\n// 3. Adquisición de variables desde contexto\nconst vMaster = Number(flow.get(\"volume_total\"));\nconst vDut = Number(flow.get(\"d_volume_total\"));\n\nif (isNaN(vMaster) || isNaN(vDut)) {\n    node.status({ fill: \"yellow\", shape: \"ring\", text: \"Esperando lecturas...\" });\n    return null;\n}\n\nconst elapsedTime = Date.now() - startTime;\nconst SETTLING_TIME_MS = 2000;\n\n// 4. Ventana de estabilización (2 segundos): refresco dinámico de tara\nif (elapsedTime < SETTLING_TIME_MS) {\n    flow.set(\"base_master\", vMaster);\n    flow.set(\"base_dut\", vDut);\n    node.status({ \n        fill: \"blue\", \n        shape: \"dot\", \n        text: `Estabilizando tara: ${((SETTLING_TIME_MS - elapsedTime) / 1000).toFixed(1)}s` \n    });\n    return null;\n}\n\n// 5. Congelamiento y verificación de bases\nlet baseM = flow.get(\"base_master\");\nlet baseD = flow.get(\"base_dut\");\n\nif (baseM === undefined || baseD === undefined) {\n    flow.set(\"base_master\", vMaster);\n    flow.set(\"base_dut\", vDut);\n    baseM = vMaster;\n    baseD = vDut;\n}\n\n// 5.1 Sincronización y filtro de pérdida de polling (anti-saltos)\nconst lastMaster = flow.get(\"last_master\");\nconst lastDut = flow.get(\"last_dut\");\n\nif (lastMaster === undefined || lastDut === undefined) {\n    flow.set(\"last_master\", vMaster);\n    flow.set(\"last_dut\", vDut);\n    return null;\n}\n\nconst stepMaster = vMaster - lastMaster;\nconst stepDut = vDut - lastDut;\n\nif (stepMaster <= 0 || stepDut <= 0) {\n    return null;\n}\n\nflow.set(\"last_master\", vMaster);\nflow.set(\"last_dut\", vDut);\n\nconst ratioPaso = stepDut / stepMaster;\nif (ratioPaso < 0.5 || ratioPaso > 2.0) {\n    return null;\n}\n\n// 6. Cálculo de netos y desvío\nconst netoMaster = vMaster - baseM;\nconst netoDut = vDut - baseD;\nconst deltaMasterDut = netoDut - netoMaster;\nconst errorPct = netoMaster !== 0 ? (deltaMasterDut / netoMaster) * 100 : 0;\n\nnode.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: `Δ: ${deltaMasterDut.toFixed(2)} | Err: ${errorPct.toFixed(2)}%`\n});\n\n//--------------------------------------\nnode.warn({\n    base_master: flow.get(\"base_master\"),\n    base_dut: flow.get(\"base_dut\"),\n    volume_total: vMaster,\n    d_volume_total: vDut\n});\n\nnode.warn({\n    netoMaster,\n    netoDut,\n    deltaMasterDut,\n    errorPct\n});\n\n//--------------------------------------\n\n\n\nreturn [\n    [\n        { topic: \"Neto Master\", payload: Number(netoMaster.toFixed(4)) },\n        { topic: \"Neto DUT\", payload: Number(netoDut.toFixed(4)) }\n    ],\n    { topic: \"Delta (DUT - Master)\", payload: Number(deltaMasterDut.toFixed(4)) }\n];",
         "outputs": 2,
         "timeout": 0,
         "noerr": 0,
@@ -5830,8 +6112,7 @@
         "wires": [
             [
                 "4a5a42b598536b75",
-                "fce8a508431859e1",
-                "1a9fd0a0e2f45f5e"
+                "fce8a508431859e1"
             ],
             [
                 "abc301bec3147b6b",
@@ -5896,8 +6177,8 @@
         "height": "4",
         "className": "",
         "interpolation": "linear",
-        "x": 1000,
-        "y": 720,
+        "x": 1040,
+        "y": 740,
         "wires": [
             []
         ]
@@ -5959,8 +6240,8 @@
         "height": 8,
         "className": "",
         "interpolation": "linear",
-        "x": 1010,
-        "y": 620,
+        "x": 1090,
+        "y": 600,
         "wires": [
             []
         ]
@@ -6022,8 +6303,8 @@
         "height": "5",
         "className": "",
         "interpolation": "linear",
-        "x": 1010,
-        "y": 660,
+        "x": 1090,
+        "y": 640,
         "wires": [
             []
         ]
@@ -6085,63 +6366,11 @@
         "height": "4",
         "className": "",
         "interpolation": "linear",
-        "x": 1000,
-        "y": 760,
+        "x": 1040,
+        "y": 780,
         "wires": [
             []
         ]
-    },
-    {
-        "id": "1a9fd0a0e2f45f5e",
-        "type": "debug",
-        "z": "afa7a4fe4e63ed28",
-        "g": "0fb1a36c98a709b9",
-        "name": "debug 6",
-        "active": false,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "true",
-        "targetType": "full",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 1000,
-        "y": 580,
-        "wires": []
-    },
-    {
-        "id": "582cc9e8e659dff6",
-        "type": "debug",
-        "z": "afa7a4fe4e63ed28",
-        "g": "0fb1a36c98a709b9",
-        "name": "debug 12",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 700,
-        "y": 600,
-        "wires": []
-    },
-    {
-        "id": "50cc8921db5a24c3",
-        "type": "debug",
-        "z": "afa7a4fe4e63ed28",
-        "g": "0fb1a36c98a709b9",
-        "name": "debug 13",
-        "active": true,
-        "tosidebar": true,
-        "console": false,
-        "tostatus": false,
-        "complete": "false",
-        "statusVal": "",
-        "statusType": "auto",
-        "x": 700,
-        "y": 740,
-        "wires": []
     },
     {
         "id": "73c5d09c4181e917",
@@ -6175,7 +6404,7 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 530,
+        "x": 390,
         "y": 780,
         "wires": [
             [
@@ -6203,14 +6432,15 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 740,
+        "x": 560,
         "y": 780,
         "wires": [
             [
                 "4a5a42b598536b75",
                 "fce8a508431859e1",
                 "abc301bec3147b6b",
-                "a04238da95bfc83f"
+                "a04238da95bfc83f",
+                "bbe1d6aeea74b0ad"
             ]
         ]
     }
