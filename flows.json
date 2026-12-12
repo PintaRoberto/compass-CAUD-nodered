@@ -186,7 +186,7 @@
             "6418974f0781e406",
             "b94fc4cb2840389d"
         ],
-        "x": 1274,
+        "x": 1034,
         "y": 139,
         "w": 212,
         "h": 182
@@ -231,12 +231,13 @@
             "047a8e2d9847f763",
             "d897458d3ec147d3",
             "3777577a87b2d422",
-            "109565918163ec9d"
+            "109565918163ec9d",
+            "f85aed50dff52e6f"
         ],
-        "x": 264,
-        "y": 1039,
+        "x": 244,
+        "y": 999,
         "w": 822,
-        "h": 162
+        "h": 202
     },
     {
         "id": "adeeed0f0a2720e2",
@@ -313,14 +314,17 @@
         },
         "nodes": [
             "3bc66d61068a67a8",
-            "de708c5c0f55f896",
             "80fb3b53ea48b0a2",
-            "7a8152f1a1acdcaf"
+            "7a8152f1a1acdcaf",
+            "bea3bbf6f7212abc",
+            "de708c5c0f55f896",
+            "aaa67086bcbaf07d",
+            "6b5d3145c206f044"
         ],
-        "x": 254,
-        "y": 1239,
-        "w": 732,
-        "h": 122
+        "x": 234,
+        "y": 1199,
+        "w": 812,
+        "h": 202
     },
     {
         "id": "856376361a680789",
@@ -345,7 +349,7 @@
         "x": 34,
         "y": 359,
         "w": 1232,
-        "h": 282
+        "h": 242
     },
     {
         "id": "7da3d4960bf44482",
@@ -385,12 +389,13 @@
             "cd26eb3a7027cbfe",
             "ee546d923ca6833b",
             "d987400e4b249b8b",
-            "f3868814d9382a50"
+            "f3868814d9382a50",
+            "34fbee52f254fb10"
         ],
         "x": 274,
         "y": 339,
         "w": 652,
-        "h": 162
+        "h": 202
     },
     {
         "id": "0fb1a36c98a709b9",
@@ -448,7 +453,7 @@
         ],
         "x": 34,
         "y": 719,
-        "w": 1572,
+        "w": 1292,
         "h": 402
     },
     {
@@ -918,16 +923,17 @@
     {
         "id": "5b41b087b84e96eb",
         "type": "ui-group",
-        "name": "Group 4",
+        "name": "Nuevo Ingreso",
         "page": "e7d82c877705d675",
-        "width": 6,
-        "height": 1,
+        "width": "12",
+        "height": "7",
         "order": 2,
         "showTitle": true,
         "className": "",
         "visible": "true",
         "disabled": "false",
-        "groupType": "default"
+        "groupType": "default",
+        "tab": ""
     },
     {
         "id": "4c0ce222cfa0b0b0",
@@ -939,14 +945,14 @@
         "order": 3,
         "showTitle": true,
         "className": "",
-        "visible": "true",
+        "visible": false,
         "disabled": "false",
         "groupType": "default"
     },
     {
         "id": "5e0b559d4218e5e5",
         "type": "ui-group",
-        "name": "Group 7",
+        "name": "TEST",
         "page": "f1013102f800e57c",
         "width": "2",
         "height": 1,
@@ -955,12 +961,13 @@
         "className": "",
         "visible": "true",
         "disabled": "false",
-        "groupType": "default"
+        "groupType": "default",
+        "tab": ""
     },
     {
         "id": "020136c6465e51b3",
         "type": "ui-group",
-        "name": "Group 5",
+        "name": "Datos de DUT Actual",
         "page": "e7d82c877705d675",
         "width": "12",
         "height": "2",
@@ -969,108 +976,8 @@
         "className": "",
         "visible": "true",
         "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "82882e5bdcee2390",
-        "type": "ui-page",
-        "name": "Micromotion Monitor",
-        "ui": "5a4a87ccb02091d8",
-        "path": "/page1",
-        "icon": "home",
-        "layout": "grid",
-        "theme": "36f72d8a4207911d",
-        "breakpoints": [
-            {
-                "name": "Default",
-                "px": "0",
-                "cols": "3"
-            },
-            {
-                "name": "Tablet",
-                "px": "576",
-                "cols": "6"
-            },
-            {
-                "name": "Small Desktop",
-                "px": "768",
-                "cols": "9"
-            },
-            {
-                "name": "Desktop",
-                "px": "1024",
-                "cols": "12"
-            }
-        ],
-        "tabs": [],
-        "order": 2,
-        "className": "",
-        "visible": true,
-        "disabled": false
-    },
-    {
-        "id": "21e27c9cde54c600",
-        "type": "ui-page",
-        "name": "DUT MONITOR",
-        "ui": "5a4a87ccb02091d8",
-        "path": "/page6",
-        "icon": "home",
-        "layout": "grid",
-        "theme": "36f72d8a4207911d",
-        "breakpoints": [
-            {
-                "name": "Default",
-                "px": "0",
-                "cols": "3"
-            },
-            {
-                "name": "Tablet",
-                "px": "576",
-                "cols": "6"
-            },
-            {
-                "name": "Small Desktop",
-                "px": "768",
-                "cols": "9"
-            },
-            {
-                "name": "Desktop",
-                "px": "1024",
-                "cols": "12"
-            }
-        ],
-        "order": 3,
-        "className": "",
-        "visible": "true",
-        "disabled": "false"
-    },
-    {
-        "id": "49ea34dc9ad2e784",
-        "type": "ui-group",
-        "name": "Micromotion Monitor",
-        "page": "82882e5bdcee2390",
-        "width": "12",
-        "height": "5",
-        "order": 1,
-        "showTitle": true,
-        "className": "",
-        "visible": true,
-        "disabled": false,
-        "groupType": "default"
-    },
-    {
-        "id": "1f7ef02fb5e596cf",
-        "type": "ui-group",
-        "name": "DUT Monitor",
-        "page": "21e27c9cde54c600",
-        "width": "12",
-        "height": "5",
-        "order": 1,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
+        "groupType": "default",
+        "tab": ""
     },
     {
         "id": "b198bbaa2e195bdf",
@@ -1123,49 +1030,6 @@
         "disabled": "false"
     },
     {
-        "id": "be60cbebe62ee537",
-        "type": "ui-group",
-        "name": "Group 9",
-        "page": "82882e5bdcee2390",
-        "width": 6,
-        "height": 1,
-        "order": 2,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "e1b273a1c0785fcd",
-        "type": "ui-group",
-        "name": "Variador Sinee",
-        "page": "82882e5bdcee2390",
-        "width": 6,
-        "height": 1,
-        "order": 3,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default",
-        "tab": ""
-    },
-    {
-        "id": "2c2461cbfb397617",
-        "type": "ui-group",
-        "name": "Group 10",
-        "page": "21e27c9cde54c600",
-        "width": 6,
-        "height": 1,
-        "order": 2,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
         "id": "2774b17f73080707",
         "type": "ui-group",
         "name": "Compass Innova SRL",
@@ -1187,6 +1051,154 @@
         "width": 6,
         "height": 1,
         "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "537b861f4bff0850",
+        "type": "ui-page",
+        "name": "Master Monitor ",
+        "ui": "5a4a87ccb02091d8",
+        "path": "/page9",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "f83a8096eed5c6b6",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "ca743516d248989c",
+        "type": "ui-page",
+        "name": "Monitor dut",
+        "ui": "5a4a87ccb02091d8",
+        "path": "/page6",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "f83a8096eed5c6b6",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "49ea34dc9ad2e784",
+        "type": "ui-group",
+        "name": "MASTER",
+        "page": "537b861f4bff0850",
+        "width": "12",
+        "height": "5",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "1f7ef02fb5e596cf",
+        "type": "ui-group",
+        "name": "DUT Monitor",
+        "page": "ca743516d248989c",
+        "width": "12",
+        "height": "5",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "be60cbebe62ee537",
+        "type": "ui-group",
+        "name": "Traza",
+        "page": "537b861f4bff0850",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "e1b273a1c0785fcd",
+        "type": "ui-group",
+        "name": "Variador Sinee",
+        "page": "537b861f4bff0850",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "2c2461cbfb397617",
+        "type": "ui-group",
+        "name": "Traza",
+        "page": "ca743516d248989c",
+        "width": 6,
+        "height": 1,
+        "order": 2,
         "showTitle": true,
         "className": "",
         "visible": "true",
@@ -1723,7 +1735,8 @@
         "name": "taotalizador de master",
         "mode": "link",
         "links": [
-            "109565918163ec9d"
+            "109565918163ec9d",
+            "71605e0ad780c40b"
         ],
         "x": 1305,
         "y": 460,
@@ -2202,7 +2215,8 @@
         "name": "taotalizador de master",
         "mode": "link",
         "links": [
-            "109565918163ec9d"
+            "109565918163ec9d",
+            "71605e0ad780c40b"
         ],
         "x": 1285,
         "y": 900,
@@ -2285,8 +2299,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 1500,
-        "y": 980,
+        "x": 1120,
+        "y": 800,
         "wires": []
     },
     {
@@ -2507,11 +2521,11 @@
         "width": 0,
         "height": 0,
         "passthru": false,
-        "outs": "all",
+        "outs": "end",
         "topic": "topic",
         "topicType": "msg",
         "thumbLabel": "false",
-        "showTicks": "always",
+        "showTicks": "false",
         "min": 0,
         "max": "5000",
         "step": 1,
@@ -3210,7 +3224,8 @@
         "mode": "link",
         "links": [
             "b93c041828bc3823",
-            "de708c5c0f55f896"
+            "de708c5c0f55f896",
+            "aaa67086bcbaf07d"
         ],
         "x": 2065,
         "y": 560,
@@ -3302,7 +3317,8 @@
         "mode": "link",
         "links": [
             "b93c041828bc3823",
-            "de708c5c0f55f896"
+            "de708c5c0f55f896",
+            "aaa67086bcbaf07d"
         ],
         "x": 2105,
         "y": 820,
@@ -3721,7 +3737,8 @@
         "mode": "link",
         "links": [
             "b93c041828bc3823",
-            "de708c5c0f55f896"
+            "de708c5c0f55f896",
+            "aaa67086bcbaf07d"
         ],
         "x": 2125,
         "y": 1020,
@@ -3794,7 +3811,8 @@
         "mode": "link",
         "links": [
             "b93c041828bc3823",
-            "de708c5c0f55f896"
+            "de708c5c0f55f896",
+            "aaa67086bcbaf07d"
         ],
         "x": 2125,
         "y": 1220,
@@ -4178,7 +4196,7 @@
         "group": "5e0b559d4218e5e5",
         "name": "",
         "label": "Iniciar TEST",
-        "order": 3,
+        "order": 5,
         "width": 0,
         "height": 0,
         "emulateClick": true,
@@ -4218,7 +4236,7 @@
         "group": "5e0b559d4218e5e5",
         "name": "",
         "label": "STOP TEST",
-        "order": 4,
+        "order": 6,
         "width": 0,
         "height": 0,
         "emulateClick": true,
@@ -4369,7 +4387,7 @@
         "yAxisProperty": "payload",
         "yAxisPropertyType": "msg",
         "ymin": "0",
-        "ymax": "40000",
+        "ymax": "4000",
         "bins": 10,
         "action": "append",
         "stackSeries": false,
@@ -4402,7 +4420,7 @@
         "height": 8,
         "className": "",
         "interpolation": "linear",
-        "x": 900,
+        "x": 880,
         "y": 1120,
         "wires": [
             []
@@ -4463,7 +4481,7 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 1380,
+        "x": 1140,
         "y": 280,
         "wires": [
             []
@@ -4476,7 +4494,7 @@
         "g": "4eaf2bb4f3531e3b",
         "name": "salida certificado",
         "info": "Salida de documento certificado\n",
-        "x": 1380,
+        "x": 1140,
         "y": 180,
         "wires": []
     },
@@ -4520,7 +4538,7 @@
             "9aeb3a620f2f7d7c",
             "4cfd9fd8430efaff"
         ],
-        "x": 305,
+        "x": 285,
         "y": 1120,
         "wires": [
             [
@@ -4656,7 +4674,7 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 370,
+        "x": 350,
         "y": 1160,
         "wires": [
             [
@@ -4684,7 +4702,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 640,
+        "x": 620,
         "y": 1160,
         "wires": [
             [
@@ -4700,7 +4718,7 @@
         "group": "2c2461cbfb397617",
         "name": "Caudal",
         "label": "Caudales instantaneos",
-        "order": 2,
+        "order": 3,
         "chartType": "line",
         "category": "topic",
         "categoryType": "msg",
@@ -4716,7 +4734,7 @@
         "yAxisProperty": "payload",
         "yAxisPropertyType": "msg",
         "ymin": "0",
-        "ymax": "40000",
+        "ymax": "4000",
         "bins": 10,
         "action": "append",
         "stackSeries": false,
@@ -4749,32 +4767,10 @@
         "height": 8,
         "className": "",
         "interpolation": "linear",
-        "x": 900,
-        "y": 1280,
+        "x": 880,
+        "y": 1320,
         "wires": [
             []
-        ]
-    },
-    {
-        "id": "de708c5c0f55f896",
-        "type": "link in",
-        "z": "688821c93960d537",
-        "g": "03e74fb35e691e6d",
-        "name": "link in 6",
-        "links": [
-            "a0647a319b3936f3",
-            "a537bb7a522aad7b",
-            "69268a6cefcde474",
-            "4f1512dc9bce1168",
-            "9aeb3a620f2f7d7c",
-            "4cfd9fd8430efaff"
-        ],
-        "x": 365,
-        "y": 1280,
-        "wires": [
-            [
-                "3bc66d61068a67a8"
-            ]
         ]
     },
     {
@@ -4809,8 +4805,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 350,
-        "y": 1320,
+        "x": 330,
+        "y": 1360,
         "wires": [
             [
                 "7a8152f1a1acdcaf"
@@ -4837,8 +4833,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 640,
-        "y": 1320,
+        "x": 620,
+        "y": 1360,
         "wires": [
             [
                 "3bc66d61068a67a8"
@@ -4854,19 +4850,19 @@
         "order": 1,
         "width": 0,
         "height": 0,
-        "name": "",
-        "label": "totalizado actual Master",
+        "name": "totalizado actual Master",
+        "label": "totalizado actual Master (L)",
         "format": "{{msg.payload}}",
         "layout": "col-center",
         "style": true,
         "font": "Arial Narrow,Nimbus Sans L,sans-serif",
-        "fontSize": 16,
+        "fontSize": "25",
         "color": "#717171",
         "wrapText": false,
         "className": "",
         "value": "payload",
         "valueType": "msg",
-        "x": 950,
+        "x": 930,
         "y": 1080,
         "wires": []
     },
@@ -4880,11 +4876,12 @@
             "99f11d91a0a33f49",
             "35db010aa5c1ce02"
         ],
-        "x": 305,
-        "y": 1080,
+        "x": 765,
+        "y": 1060,
         "wires": [
             [
-                "3777577a87b2d422"
+                "3777577a87b2d422",
+                "f85aed50dff52e6f"
             ]
         ]
     },
@@ -4961,8 +4958,8 @@
         "precision": "",
         "retentionPolicy": "",
         "org": "compass",
-        "x": 570,
-        "y": 460,
+        "x": 610,
+        "y": 420,
         "wires": [
             [
                 "923d103bb2ac367d"
@@ -4982,8 +4979,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 380,
-        "y": 460,
+        "x": 440,
+        "y": 420,
         "wires": [
             [
                 "73d55cfc35c3827f"
@@ -5003,7 +5000,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 820,
+        "x": 800,
         "y": 460,
         "wires": [
             [
@@ -5033,8 +5030,8 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 160,
-        "y": 460,
+        "x": 140,
+        "y": 520,
         "wires": [
             [
                 "0c50278b99dfaaaa"
@@ -5054,7 +5051,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<div\n    style=\"background-color: #005a9e; color: white; padding: 6px 12px; font-weight: bold; font-size: 13px; border-radius: 2px 2px 0 0;\">\n    3. Mediciones y Resultados del Batch\n</div>\n\n<table\n    style=\"width: 100%; border-collapse: collapse; text-align: center; font-family: Arial, sans-serif; font-size: 13px; border: 1px solid #ccc;\">\n    <thead>\n        <tr style=\"background-color: #e8e8e8; border-bottom: 2px solid #bbb; height: 36px;\">\n            <th style=\"border-right: 1px solid #ccc; width: 15%;\">Corrida</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Patrón [dm3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Indicación DUT [dm3]</th>\n            <th style=\"border-right: 1px solid #ccc; width: 22%;\">Error Abs. [dm3]</th>\n            <th style=\"width: 19%;\">Error Relativo [%]</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr v-for=\"row in msg.payload.corridas\" :key=\"row.corrida\" style=\"border-bottom: 1px solid #ddd; height: 32px;\">\n            <td style=\"border-right: 1px solid #eee; font-weight: bold;\">{{ row.corrida }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_master }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.net_dut }}</td>\n            <td style=\"border-right: 1px solid #eee;\">{{ row.err_abs }}</td>\n            <td style=\"font-weight: bold;\">{{ row.err_rel }}</td>\n        </tr>\n    </tbody>\n</table>",
+        "format": "<!-- ===================================================== -->\n<!-- 3. MEDICIONES Y RESULTADOS DEL BATCH                  -->\n<!-- ===================================================== -->\n\n<div style=\"\n    background-color:#005a9e;\n    color:white;\n    padding:6px 12px;\n    font-weight:bold;\n    font-size:13px;\n    border-radius:2px 2px 0 0;\">\n    3. Mediciones y Resultados del Batch\n</div>\n\n<br>\n\n<table style=\"\n    width:100%;\n    border-collapse:collapse;\n    text-align:center;\n    font-family:Arial,sans-serif;\n    font-size:13px;\n    border:1px solid #ccc;\">\n\n    <thead>\n        <tr style=\"\n            background-color:#e8e8e8;\n            border-bottom:2px solid #bbb;\n            height:36px;\">\n\n            <th style=\"border-right:1px solid #ccc;width:15%;\">\n                Corrida\n            </th>\n\n            <th style=\"border-right:1px solid #ccc;width:22%;\">\n                Patrón [dm³]\n            </th>\n\n            <th style=\"border-right:1px solid #ccc;width:22%;\">\n                Indicación DUT [dm³]\n            </th>\n\n            <th style=\"border-right:1px solid #ccc;width:22%;\">\n                Error Abs. [dm³]\n            </th>\n\n            <th style=\"width:19%;\">\n                Error Relativo [%]\n            </th>\n\n        </tr>\n    </thead>\n\n    <tbody>\n\n        <tr v-for=\"row in msg.payload.corridas\" :key=\"row.corrida\" style=\"\n                border-bottom:1px solid #ddd;\n                height:32px;\">\n\n            <td style=\"\n                border-right:1px solid #eee;\n                font-weight:bold;\">\n\n                {{ row.corrida }}\n\n            </td>\n\n            <td style=\"border-right:1px solid #eee;\">\n                {{ row.net_master }}\n            </td>\n\n            <td style=\"border-right:1px solid #eee;\">\n                {{ row.net_dut }}\n            </td>\n\n            <td style=\"border-right:1px solid #eee;\">\n                {{ row.err_abs }}\n            </td>\n\n            <td style=\"font-weight:bold;\">\n                {{ row.err_rel }}\n            </td>\n\n        </tr>\n\n    </tbody>\n\n</table>\n\n<br><br>\n\n\n\n\n\n",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
@@ -5148,7 +5145,7 @@
             "07365959a512317a"
         ],
         "x": 155,
-        "y": 520,
+        "y": 560,
         "wires": [
             [
                 "0c50278b99dfaaaa"
@@ -5402,8 +5399,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 380,
-        "y": 600,
+        "x": 140,
+        "y": 440,
         "wires": [
             [
                 "7b590551942935e7"
@@ -5449,6 +5446,124 @@
                 "0c50278b99dfaaaa"
             ]
         ]
+    },
+    {
+        "id": "bea3bbf6f7212abc",
+        "type": "ui-text",
+        "z": "688821c93960d537",
+        "g": "03e74fb35e691e6d",
+        "group": "2c2461cbfb397617",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "totalizado actual DUT",
+        "label": "totalizado actual DUT (L)",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "Arial Narrow,Nimbus Sans L,sans-serif",
+        "fontSize": "25",
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 920,
+        "y": 1280,
+        "wires": []
+    },
+    {
+        "id": "de708c5c0f55f896",
+        "type": "link in",
+        "z": "688821c93960d537",
+        "g": "03e74fb35e691e6d",
+        "name": "link in 6",
+        "links": [
+            "a0647a319b3936f3",
+            "a537bb7a522aad7b",
+            "69268a6cefcde474",
+            "4f1512dc9bce1168",
+            "9aeb3a620f2f7d7c",
+            "4cfd9fd8430efaff"
+        ],
+        "x": 345,
+        "y": 1320,
+        "wires": [
+            [
+                "3bc66d61068a67a8"
+            ]
+        ]
+    },
+    {
+        "id": "aaa67086bcbaf07d",
+        "type": "link in",
+        "z": "688821c93960d537",
+        "g": "03e74fb35e691e6d",
+        "name": "link in 10",
+        "links": [
+            "4f1512dc9bce1168",
+            "69268a6cefcde474",
+            "9aeb3a620f2f7d7c",
+            "a0647a319b3936f3"
+        ],
+        "x": 755,
+        "y": 1260,
+        "wires": [
+            [
+                "bea3bbf6f7212abc",
+                "6b5d3145c206f044"
+            ]
+        ]
+    },
+    {
+        "id": "f85aed50dff52e6f",
+        "type": "ui-text",
+        "z": "688821c93960d537",
+        "g": "fada5b59fe77f576",
+        "group": "5e0b559d4218e5e5",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "totalizado actual Master",
+        "label": "totalizado actual Master",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "Arial Narrow,Nimbus Sans L,sans-serif",
+        "fontSize": "25",
+        "color": "#800080",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 930,
+        "y": 1040,
+        "wires": []
+    },
+    {
+        "id": "6b5d3145c206f044",
+        "type": "ui-text",
+        "z": "688821c93960d537",
+        "g": "03e74fb35e691e6d",
+        "group": "5e0b559d4218e5e5",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "totalizado actual DUT",
+        "label": "totalizado actual DUT",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "Arial Narrow,Nimbus Sans L,sans-serif",
+        "fontSize": "25",
+        "color": "#800040",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 920,
+        "y": 1240,
+        "wires": []
     },
     {
         "id": "d33d99b6ab45076d",
@@ -6442,6 +6557,36 @@
                 "a04238da95bfc83f",
                 "bbe1d6aeea74b0ad"
             ]
+        ]
+    },
+    {
+        "id": "34fbee52f254fb10",
+        "type": "ui_countdown_timer_switch",
+        "z": "afa7a4fe4e63ed28",
+        "g": "aaba096cbbc20159",
+        "name": "",
+        "label": "cronometro",
+        "group": "MASTER",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "countdowns": [
+            "5",
+            "10",
+            "15",
+            "30"
+        ],
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "topic": "",
+        "outputState": "",
+        "showDropdown": false,
+        "x": 760,
+        "y": 500,
+        "wires": [
+            []
         ]
     }
 ]
